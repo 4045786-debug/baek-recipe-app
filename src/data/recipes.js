@@ -32,11 +32,15 @@ export const getRecipeCategories = (recipe) => {
 };
 
 export const getYoutubeThumb = (recipe) => {
-  if (typeof recipe === 'object' && recipe?.thumbnail) {
-    return recipe.thumbnail;
-  }
+  const thumb = typeof recipe === 'object' ? recipe?.thumbnail : '';
   const vid = typeof recipe === 'object' ? recipe?.youtubeId || recipe?.id : recipe;
-  return `/thumbs/${vid}.jpg`;
+  if (thumb && !thumb.includes('i.ytimg.com/')) {
+    return thumb;
+  }
+  if (vid) {
+    return `https://i.ytimg.com/vi/${vid}/mq3.jpg`;
+  }
+  return thumb || `/thumbs/${vid}.jpg`;
 };
 
 export const getYoutubeUrl = (recipeOrId) => {
