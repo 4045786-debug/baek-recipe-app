@@ -3,6 +3,7 @@ import recipesData from './recipes.json';
 export const PLAYLIST_ID = 'PL-611RL1K_tiAKmnLpMavM24zskZQK2kV';
 
 export const CATEGORIES = [
+  { id: 'New Menu', label: 'New Menu', icon: '✨', bg: '#FFF4E5' },
   { id: 'Meat', label: 'Meat', icon: '🥩', bg: '#FFF1F0' },
   { id: 'Seafood & Fish', label: 'Seafood & Fish', icon: '🐟', bg: '#ECF8FF' },
   { id: 'Rice', label: 'Rice', icon: '🍚', bg: '#F4F7FF' },
