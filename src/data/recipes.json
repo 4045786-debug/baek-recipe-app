@@ -1,12 +1,264 @@
 [
   {
+    "id": "OWgTsriFMh8",
+    "title": "Quick No-Rinse Cut Napa Cabbage Kimchi (Mat-kimchi)",
+    "shortTitle": "Quick Cut Kimchi",
+    "category": "Kimchi & Pickles",
+    "youtubeId": "OWgTsriFMh8",
+    "youtubeUrl": "https://www.youtube.com/watch?v=OWgTsriFMh8",
+    "thumbnail": "https://i.ytimg.com/vi/OWgTsriFMh8/hqdefault.jpg",
+    "featured": false,
+    "recommended": false,
+    "description": "Quick, no-rinse cut napa cabbage kimchi (Mat-kimchi) brined in salted sugar water and tossed with blended apple, fresh red chilies, and cold cooked rice.\nIncludes 13 measured ingredients and step-by-step instructions.",
+    "ingredients": [
+      {
+        "name": "Napa cabbage",
+        "amount": "1 head"
+      },
+      {
+        "name": "Garlic chives (Buchu)",
+        "amount": "100g"
+      },
+      {
+        "name": "Scallions",
+        "amount": "10 stalks"
+      },
+      {
+        "name": "Salt (for brining)",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Sugar (for brining)",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Water (for brining)",
+        "amount": "6 cups (1,200ml)"
+      },
+      {
+        "name": "Reserved cabbage brining liquid",
+        "amount": "1 cup (200ml)"
+      },
+      {
+        "name": "Cooked rice (cold)",
+        "amount": "5 tbsp"
+      },
+      {
+        "name": "Fresh red chili peppers",
+        "amount": "10 pcs"
+      },
+      {
+        "name": "Gochugaru (Korean chili flakes)",
+        "amount": "1 cup (200ml)"
+      },
+      {
+        "name": "Salted shrimp (Saeujeot)",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Apple",
+        "amount": "1 pc"
+      },
+      {
+        "name": "Minced garlic",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Minced ginger",
+        "amount": "1/4 tsp"
+      },
+      {
+        "name": "Salt (for seasoning)",
+        "amount": "to taste"
+      }
+    ],
+    "steps": [
+      "Trim tough outer leaves from 1 head of napa cabbage, halve lengthwise, and cut into 3–4cm bite-sized pieces. Wash the cut cabbage thoroughly 3–4 times in clean water and drain.",
+      "Cut 10 scallions into 2–3cm lengths, 100g garlic chives into 3cm lengths, chop 10 red chili peppers for blending, and peel, core, and slice 1 apple.",
+      "Dissolve 2 tbsp salt and 1 tbsp sugar in 6 cups (1,200ml) water, pour over the washed cabbage, and brine for 40 minutes, flipping once after 20 minutes. Drain the cabbage without rinsing and reserve 1 cup (200ml) of the brining liquid.",
+      "Blend the 1 cup reserved brining liquid, 5 tbsp cold cooked rice, 2 tbsp salted shrimp, peeled apple, and 10 chopped red chili peppers until smooth.",
+      "In a mixing bowl, stir 1 cup gochugaru, 2 tbsp minced garlic, 1/4 tsp minced ginger, and a pinch of salt into the blended paste.",
+      "Toss the brined cabbage with the kimchi paste until evenly coated, then gently fold in the scallions and garlic chives before storing in an airtight container."
+    ],
+    "categories": [
+      "Kimchi & Pickles"
+    ],
+    "searchKeywordsKo": "맛김치 막김치 배추김치 겉절이 김치 김치담그기"
+  },
+  {
+    "id": "JTuLYuIG06M",
+    "title": "2-Head Napa Cabbage Kimchi (Baechu-kimchi)",
+    "shortTitle": "Napa Cabbage Kimchi",
+    "category": "Kimchi & Pickles",
+    "youtubeId": "JTuLYuIG06M",
+    "youtubeUrl": "https://www.youtube.com/watch?v=JTuLYuIG06M",
+    "thumbnail": "https://i.ytimg.com/vi/JTuLYuIG06M/hqdefault.jpg",
+    "featured": false,
+    "recommended": false,
+    "description": "Crisp, clean-tasting 2-head napa cabbage kimchi (Baechu-kimchi) made with flour paste, blended fresh red chilies, garlic, ginger, and julienned radish.\nIncludes 13 measured ingredients and step-by-step instructions.",
+    "ingredients": [
+      {
+        "name": "Small summer napa cabbage",
+        "amount": "2 heads (2.8kg)"
+      },
+      {
+        "name": "Korean radish",
+        "amount": "1/3 pc (320g)"
+      },
+      {
+        "name": "Scallions",
+        "amount": "1 handful (140g)"
+      },
+      {
+        "name": "Coarse sea salt (for salting)",
+        "amount": "2 cups + a little (300g)"
+      },
+      {
+        "name": "Water (for salting)",
+        "amount": "250ml"
+      },
+      {
+        "name": "Gochugaru (Korean chili flakes)",
+        "amount": "2.5 cups + a little (180g)"
+      },
+      {
+        "name": "Plum extract (Maesil-aek)",
+        "amount": "4 tbsp (40g)"
+      },
+      {
+        "name": "Anchovy fish sauce",
+        "amount": "4 tbsp (40g)"
+      },
+      {
+        "name": "Coarse sea salt (for seasoning)",
+        "amount": "1 tbsp (15g)"
+      },
+      {
+        "name": "Fresh red chili peppers",
+        "amount": "6-7 pcs (110g)"
+      },
+      {
+        "name": "Garlic cloves",
+        "amount": "15 cloves (95g, ~4 tbsp minced)"
+      },
+      {
+        "name": "Ginger",
+        "amount": "2 pieces (25g)"
+      },
+      {
+        "name": "Flour paste (1.5 tbsp / 20g flour + 500ml water)",
+        "amount": "1 batch"
+      }
+    ],
+    "steps": [
+      "Halve 2 small napa cabbages, make a slit at the stem, and tear into quarters. Wet the cabbages in water, sprinkle 2 cups coarse sea salt mainly on the thick stems, pour 250ml water over top, and salt for 2 hours, rotating the cabbages halfway through for even salting.",
+      "Rinse the lightly salted cabbages twice thoroughly between the leaves and drain well.",
+      "Whisk 1.5 tbsp (20g) flour into 500ml water, simmer over low heat until bubbling, cook 30–60 seconds longer, and let cool completely.",
+      "Blend 6–7 red chili peppers, 15 garlic cloves, 2 pieces ginger, and the cooled flour paste until smooth.",
+      "Julienne 1/3 Korean radish (320g) and cut 1 handful scallions (140g) into 3cm lengths.",
+      "In a mixing bowl, coat the julienned radish with 2.5 cups gochugaru first for vibrant color, then mix in the blended chili paste, 4 tbsp anchovy fish sauce, 4 tbsp plum extract, 1 tbsp coarse salt, and scallions. Taste with a salted cabbage leaf and adjust saltiness if needed.",
+      "Spread a light, even layer of kimchi paste between the cabbage leaves, let ferment briefly at room temperature, and store in the refrigerator."
+    ],
+    "categories": [
+      "Kimchi & Pickles"
+    ],
+    "searchKeywordsKo": "배추김치 포기김치 김장김치 김치 김치담그기"
+  },
+  {
+    "id": "_B1JYGIZk0Y",
+    "title": "Easy Cut Napa Cabbage Kimchi (Mat-kimchi)",
+    "shortTitle": "Easy Cut Kimchi",
+    "category": "Kimchi & Pickles",
+    "youtubeId": "_B1JYGIZk0Y",
+    "youtubeUrl": "https://www.youtube.com/watch?v=_B1JYGIZk0Y",
+    "thumbnail": "https://i.ytimg.com/vi/_B1JYGIZk0Y/hqdefault.jpg",
+    "featured": false,
+    "recommended": false,
+    "description": "Crisp, flavorful cut napa cabbage kimchi (Mat-kimchi) made easy with blended pear, onion, cooked rice, and anchovy-kelp broth.\nIncludes 15 measured ingredients and step-by-step instructions.",
+    "ingredients": [
+      {
+        "name": "Napa cabbage",
+        "amount": "1 head (2kg)"
+      },
+      {
+        "name": "Korean radish",
+        "amount": "200g"
+      },
+      {
+        "name": "Scallions (Chives)",
+        "amount": "100g"
+      },
+      {
+        "name": "Coarse sea salt",
+        "amount": "1 cup (200ml)"
+      },
+      {
+        "name": "Lukewarm water (for salting)",
+        "amount": "700ml"
+      },
+      {
+        "name": "Korean pear",
+        "amount": "1/4 pc"
+      },
+      {
+        "name": "Onion",
+        "amount": "1/2 pc"
+      },
+      {
+        "name": "Cooked rice (cold)",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Salted shrimp (Saeujeot)",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Anchovy-kelp broth (7g kelp, 10 anchovies, 200ml water boiled 10 min)",
+        "amount": "150ml"
+      },
+      {
+        "name": "Gochugaru (Korean chili flakes)",
+        "amount": "7 tbsp"
+      },
+      {
+        "name": "Minced garlic",
+        "amount": "3 tbsp"
+      },
+      {
+        "name": "Plum extract (Maesil-cheong)",
+        "amount": "3 tbsp"
+      },
+      {
+        "name": "Anchovy fish sauce",
+        "amount": "3 tbsp"
+      },
+      {
+        "name": "Ginger syrup (Saenggang-cheong)",
+        "amount": "1 tbsp"
+      }
+    ],
+    "steps": [
+      "Quarter 1 head of napa cabbage (2kg), remove the root core, cut into bite-sized pieces (halving wider bottom stems lengthwise), and rinse twice to remove any dirt.",
+      "Layer the cabbage in a large bowl while sprinkling most of the 1 cup coarse sea salt evenly between layers. Dissolve the remaining handful of salt in 700ml lukewarm water and pour over the cabbage. Salt for 1 hour, flipping once after 30 minutes.",
+      "Rinse the salted cabbage 1–2 times in clean water and drain in a colander for 20–30 minutes until thoroughly dry.",
+      "Simmer 7g dried kelp and 10 dried anchovies in 200ml water for 10 minutes, then measure out 150ml cooled broth. Blend the 1/4 peeled cored pear, 1/2 onion, 1 tbsp cold cooked rice, 1 tbsp salted shrimp, and 150ml broth until smooth.",
+      "Julienne 200g Korean radish and cut 100g scallions into 4–5cm lengths.",
+      "In a bowl, mix the blended paste with 5 tbsp gochugaru, 3 tbsp minced garlic, 1 tbsp ginger syrup, 3 tbsp plum extract, and 3 tbsp anchovy fish sauce, letting the chili flakes bloom.",
+      "Place the drained cabbage in a mixing bowl, sprinkle the remaining 2 tbsp gochugaru on top to absorb moisture and coat evenly, add the radish and scallions, and toss thoroughly with the kimchi paste. Leave at room temperature for half a day to 1 day before refrigerating."
+    ],
+    "categories": [
+      "Kimchi & Pickles"
+    ],
+    "searchKeywordsKo": "맛김치 배추김치 김치 김치담그기"
+  },
+  {
     "id": "yI67M3IS4GI",
     "title": "Crispy Canned Corn Pancakes (Oksusu Jeon)",
     "shortTitle": "Crispy Corn Pancakes",
     "category": "New Menu",
     "youtubeId": "yI67M3IS4GI",
     "youtubeUrl": "https://www.youtube.com/watch?v=yI67M3IS4GI",
-    "thumbnail": "https://i.ytimg.com/vi/yI67M3IS4GI/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/yI67M3IS4GI.webp",
     "featured": false,
     "recommended": false,
     "description": "Sweet and crispy Korean corn pancakes made from canned corn, finished with condensed milk, parmesan cheese, and chili powder.\nIncludes 8 measured ingredients and step-by-step instructions.",
@@ -75,7 +327,7 @@
     "category": "New Menu",
     "youtubeId": "eZzBMCZYEfc",
     "youtubeUrl": "https://www.youtube.com/watch?v=eZzBMCZYEfc",
-    "thumbnail": "https://i.ytimg.com/vi/eZzBMCZYEfc/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/eZzBMCZYEfc.webp",
     "featured": false,
     "recommended": false,
     "description": "Tender thinly sliced pork layered with fresh vegetables and steamed to perfection, served with a tangy garlic-chili dipping sauce.\nIncludes 14 measured ingredients and step-by-step instructions.",
@@ -159,7 +411,7 @@
     "category": "New Menu",
     "youtubeId": "Eino3yP-Wk0",
     "youtubeUrl": "https://www.youtube.com/watch?v=Eino3yP-Wk0",
-    "thumbnail": "https://i.ytimg.com/vi/Eino3yP-Wk0/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/Eino3yP-Wk0.webp",
     "featured": false,
     "recommended": false,
     "description": "Savory and spicy braised tofu simmered with salted shrimp, chili powder, and fragrant perilla oil for an irresistible rice companion.\nIncludes 11 measured ingredients and step-by-step instructions.",
@@ -230,7 +482,7 @@
     "category": "New Menu",
     "youtubeId": "iWWQBoS3SL4",
     "youtubeUrl": "https://www.youtube.com/watch?v=iWWQBoS3SL4",
-    "thumbnail": "https://i.ytimg.com/vi/iWWQBoS3SL4/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/iWWQBoS3SL4.webp",
     "featured": false,
     "recommended": false,
     "description": "Chewy thin wheat noodles tossed in a sweet-and-tangy gochujang sauce and topped generously with freshly crushed toasted sesame seeds.\nIncludes 10 measured ingredients and step-by-step instructions.",
@@ -298,7 +550,7 @@
     "category": "New Menu",
     "youtubeId": "nFCahVPrnD0",
     "youtubeUrl": "https://www.youtube.com/watch?v=nFCahVPrnD0",
-    "thumbnail": "https://i.ytimg.com/vi/nFCahVPrnD0/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/nFCahVPrnD0.webp",
     "featured": false,
     "recommended": false,
     "description": "Rich and savory country-style thick soybean paste simmered in rice water with torn soup anchovies and aromatics, perfect over warm rice or wraps.\nIncludes 10 measured ingredients and step-by-step instructions.",
@@ -367,7 +619,7 @@
     "category": "New Menu",
     "youtubeId": "iij0bMkadEw",
     "youtubeUrl": "https://www.youtube.com/watch?v=iij0bMkadEw",
-    "thumbnail": "https://i.ytimg.com/vi/iij0bMkadEw/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/iij0bMkadEw.webp",
     "featured": false,
     "recommended": false,
     "description": "Deeply umami knife-cut noodle soup simmered in rich kelp broth with tender potatoes, zucchini, and julienned kelp.\nIncludes 16 measured ingredients and step-by-step instructions.",
@@ -463,7 +715,7 @@
     "category": "New Menu",
     "youtubeId": "YXMxnHx7yZQ",
     "youtubeUrl": "https://www.youtube.com/watch?v=YXMxnHx7yZQ",
-    "thumbnail": "https://i.ytimg.com/vi/YXMxnHx7yZQ/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/YXMxnHx7yZQ.webp",
     "featured": false,
     "recommended": false,
     "description": "Soft, thick scrambled eggs topped with melted cheese and crispy bacon on buttered toast with sweet mayo and spicy chili-mayo sauces.\nIncludes 13 measured ingredients and step-by-step instructions.",
@@ -548,7 +800,7 @@
     "category": "New Menu",
     "youtubeId": "nj-DjQFEZb0",
     "youtubeUrl": "https://www.youtube.com/watch?v=nj-DjQFEZb0",
-    "thumbnail": "https://i.ytimg.com/vi/nj-DjQFEZb0/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/nj-DjQFEZb0.webp",
     "featured": false,
     "recommended": false,
     "description": "Foolproof Korean soft tofu stew made in one pot without a separate paste, infused with chili-sesame oil, ground pork, and Manila clams.\nIncludes 16 measured ingredients and step-by-step instructions.",
@@ -644,7 +896,7 @@
     "category": "New Menu",
     "youtubeId": "zS_o6psOt9g",
     "youtubeUrl": "https://www.youtube.com/watch?v=zS_o6psOt9g",
-    "thumbnail": "https://i.ytimg.com/vi/zS_o6psOt9g/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/zS_o6psOt9g.webp",
     "featured": false,
     "recommended": false,
     "description": "Sweet, creamy, and bubbly Korean bar-style corn cheese made either on a sizzling frying pan or easily baked in an air fryer.\nIncludes 15 measured ingredients and step-by-step instructions.",
@@ -739,7 +991,7 @@
     "category": "New Menu",
     "youtubeId": "JKZqaFpJHn0",
     "youtubeUrl": "https://www.youtube.com/watch?v=JKZqaFpJHn0",
-    "thumbnail": "https://i.ytimg.com/vi/JKZqaFpJHn0/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/JKZqaFpJHn0.webp",
     "featured": false,
     "recommended": false,
     "description": "A quick and comforting Korean-style oatmeal porridge simmered with tangy sour kimchi and topped with savory canned tuna and sesame oil.\nIncludes 8 measured ingredients and step-by-step instructions.",
@@ -796,7 +1048,7 @@
     "category": "New Menu",
     "youtubeId": "QFTBQF5l0Ro",
     "youtubeUrl": "https://www.youtube.com/watch?v=QFTBQF5l0Ro",
-    "thumbnail": "https://i.ytimg.com/vi/QFTBQF5l0Ro/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/QFTBQF5l0Ro.webp",
     "featured": false,
     "recommended": false,
     "description": "A crispy, kid-friendly air fryer pizza using sautéed julienned sweet potatoes as the crust, loaded with bacon, veggies, corn, and melted cheese.\nIncludes 10 measured ingredients and step-by-step instructions.",
@@ -866,7 +1118,7 @@
     "category": "New Menu",
     "youtubeId": "du9q1BldDHU",
     "youtubeUrl": "https://www.youtube.com/watch?v=du9q1BldDHU",
-    "thumbnail": "https://i.ytimg.com/vi/du9q1BldDHU/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/du9q1BldDHU.webp",
     "featured": false,
     "recommended": false,
     "description": "Juicy chicken thigh seared skin-side down in its own fat, simmered with sweet soy-mirin sauce and soft scrambled egg over steamed rice.\nIncludes 11 measured ingredients and step-by-step instructions.",
@@ -941,7 +1193,7 @@
     "category": "New Menu",
     "youtubeId": "FN02e4DYvpA",
     "youtubeUrl": "https://www.youtube.com/watch?v=FN02e4DYvpA",
-    "thumbnail": "https://i.ytimg.com/vi/FN02e4DYvpA/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/FN02e4DYvpA.webp",
     "featured": false,
     "recommended": false,
     "description": "Crunchy young summer radish greens stir-fried with savory ground pork, toasted soybean paste, and gochujang over a bowl of steamed rice.\nIncludes 17 measured ingredients and step-by-step instructions.",
@@ -1042,7 +1294,7 @@
     "category": "New Menu",
     "youtubeId": "1smKGJS_9p0",
     "youtubeUrl": "https://www.youtube.com/watch?v=1smKGJS_9p0",
-    "thumbnail": "https://i.ytimg.com/vi/1smKGJS_9p0/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/1smKGJS_9p0.webp",
     "featured": false,
     "recommended": false,
     "description": "An upgraded Korean rolled omelet packed with finely snipped seafood-pork dumplings for extra juiciness and savory bite.\nIncludes 5 measured ingredients and step-by-step instructions.",
@@ -1087,7 +1339,7 @@
     "category": "New Menu",
     "youtubeId": "T7YJviWhquo",
     "youtubeUrl": "https://www.youtube.com/watch?v=T7YJviWhquo",
-    "thumbnail": "https://i.ytimg.com/vi/T7YJviWhquo/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/T7YJviWhquo.webp",
     "featured": false,
     "recommended": false,
     "description": "A foolproof everyday Korean rolled omelet speckled with finely minced carrots and green onions.\nIncludes 6 measured ingredients and step-by-step instructions.",
@@ -1141,7 +1393,7 @@
     "category": "New Menu",
     "youtubeId": "jBdQ65yHB_U",
     "youtubeUrl": "https://www.youtube.com/watch?v=jBdQ65yHB_U",
-    "thumbnail": "https://i.ytimg.com/vi/jBdQ65yHB_U/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/jBdQ65yHB_U.webp",
     "featured": false,
     "recommended": false,
     "description": "Plump shrimp, button mushrooms, and cherry tomatoes simmered in fragrant garlic-and-chili infused olive oil, served with toasted baguette.\nIncludes 10 measured ingredients and step-by-step instructions.",
@@ -1208,7 +1460,7 @@
     "category": "New Menu",
     "youtubeId": "9OYciHKmgus",
     "youtubeUrl": "https://www.youtube.com/watch?v=9OYciHKmgus",
-    "thumbnail": "https://i.ytimg.com/vi/9OYciHKmgus/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/9OYciHKmgus.webp",
     "featured": false,
     "recommended": false,
     "description": "A light and refreshing salad featuring crisp greens, cherry tomatoes, olives, and either crispy starch-fried tofu cubes or crumbled fresh tofu with a savory soy pickling dressing.\nIncludes 20 measured ingredients and step-by-step instructions.",
@@ -1320,7 +1572,7 @@
     "category": "New Menu",
     "youtubeId": "kj2ZupQ7fts",
     "youtubeUrl": "https://www.youtube.com/watch?v=kj2ZupQ7fts",
-    "thumbnail": "https://i.ytimg.com/vi/kj2ZupQ7fts/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/kj2ZupQ7fts.webp",
     "featured": false,
     "recommended": false,
     "description": "An irresistible Korean comfort bowl layering fluffy scrambled eggs, crispy pan-fried Spam, sweet-and-savory sautéed kimchi, and creamy mayonnaise over hot rice.\nIncludes 9 measured ingredients and step-by-step instructions.",
@@ -1383,7 +1635,7 @@
     "category": "New Menu",
     "youtubeId": "AlK2Gl6kHZI",
     "youtubeUrl": "https://www.youtube.com/watch?v=AlK2Gl6kHZI",
-    "thumbnail": "https://i.ytimg.com/vi/AlK2Gl6kHZI/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/AlK2Gl6kHZI.webp",
     "featured": false,
     "recommended": false,
     "description": "Soy-scented vegetable fried rice blanketed in a silky soft-scrambled egg sheet and paired with a rich roux-based ketchup gravy.\nIncludes 17 measured ingredients and step-by-step instructions.",
@@ -1484,7 +1736,7 @@
     "category": "New Menu",
     "youtubeId": "aXJgN_JjYDg",
     "youtubeUrl": "https://www.youtube.com/watch?v=aXJgN_JjYDg",
-    "thumbnail": "https://i.ytimg.com/vi/aXJgN_JjYDg/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/aXJgN_JjYDg.webp",
     "featured": false,
     "recommended": false,
     "description": "Deep-fried skin-on sweet potato wedges coated in a thin, glass-like crackly caramel shell that never sticks to your hands.\nIncludes 4 measured ingredients and step-by-step instructions.",
@@ -1528,7 +1780,7 @@
     "category": "New Menu",
     "youtubeId": "_O4tvQtZDiU",
     "youtubeUrl": "https://www.youtube.com/watch?v=_O4tvQtZDiU",
-    "thumbnail": "https://i.ytimg.com/vi/_O4tvQtZDiU/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/_O4tvQtZDiU.webp",
     "featured": false,
     "recommended": false,
     "description": "A 5-minute black bean rice bowl combining aromatic scallion oil, fluffy scrambled eggs, and savory all-purpose jjajang sauce.\nIncludes 6 measured ingredients and step-by-step instructions.",
@@ -1578,7 +1830,7 @@
     "category": "New Menu",
     "youtubeId": "-bewV9LQ_JU",
     "youtubeUrl": "https://www.youtube.com/watch?v=-bewV9LQ_JU",
-    "thumbnail": "https://i.ytimg.com/vi/-bewV9LQ_JU/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/-bewV9LQ_JU.webp",
     "featured": false,
     "recommended": false,
     "description": "Crunchy julienned raw sweet potato seasoned in a bright, sweet-and-tangy chili dressing served over warm rice with thinned gochujang.\nIncludes 14 measured ingredients and step-by-step instructions.",
@@ -1662,7 +1914,7 @@
     "category": "New Menu",
     "youtubeId": "7S9VN54ldnU",
     "youtubeUrl": "https://www.youtube.com/watch?v=7S9VN54ldnU",
-    "thumbnail": "https://i.ytimg.com/vi/7S9VN54ldnU/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/7S9VN54ldnU.webp",
     "featured": false,
     "recommended": false,
     "description": "A rich, restaurant-worthy homemade black bean sauce with pork and fried chunjang, put straight to work in savory-sweet jjajang tteokbokki.\nIncludes 18 measured ingredients and step-by-step instructions.",
@@ -1767,7 +2019,7 @@
     "category": "New Menu",
     "youtubeId": "rgKIUQgzhbs",
     "youtubeUrl": "https://www.youtube.com/watch?v=rgKIUQgzhbs",
-    "thumbnail": "https://i.ytimg.com/vi/rgKIUQgzhbs/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/rgKIUQgzhbs.webp",
     "featured": false,
     "recommended": false,
     "description": "Sweet butter-caramelized onions folded with scrambled eggs and toasted curry powder, stuffed into warm rolls or buns.\nIncludes 8 measured ingredients and step-by-step instructions.",
@@ -1826,7 +2078,7 @@
     "category": "New Menu",
     "youtubeId": "NvoCWyO0Vfg",
     "youtubeUrl": "https://www.youtube.com/watch?v=NvoCWyO0Vfg",
-    "thumbnail": "https://i.ytimg.com/vi/NvoCWyO0Vfg/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/NvoCWyO0Vfg.webp",
     "featured": false,
     "recommended": false,
     "description": "Chilled chewy ramyun noodles coated in nutty perilla oil, a sweet-savory boiled ramyun sauce, and mounds of toasted crushed seaweed.\nIncludes 9 measured ingredients and step-by-step instructions.",
@@ -1892,7 +2144,7 @@
     "category": "New Menu",
     "youtubeId": "6AmBDFIJRE8",
     "youtubeUrl": "https://www.youtube.com/watch?v=6AmBDFIJRE8",
-    "thumbnail": "https://i.ytimg.com/vi/6AmBDFIJRE8/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/6AmBDFIJRE8.webp",
     "featured": false,
     "recommended": false,
     "description": "Savory Korean blood sausage stir-fried without red chili paste alongside crisp vegetables, chewy glass noodles, perilla powder, and a tangy dipping sauce.\nIncludes 24 measured ingredients and step-by-step instructions.",
@@ -2021,7 +2273,7 @@
     "category": "New Menu",
     "youtubeId": "__EQyG0qFuE",
     "youtubeUrl": "https://www.youtube.com/watch?v=__EQyG0qFuE",
-    "thumbnail": "https://i.ytimg.com/vi/__EQyG0qFuE/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/__EQyG0qFuE.webp",
     "featured": false,
     "recommended": false,
     "description": "Refreshing cold wheat noodles served in a crisp sweet-and-tangy soy pickling broth topped with kimchi, seaweed, and crunchy pickled radish.\nIncludes 9 measured ingredients and step-by-step instructions.",
@@ -2084,7 +2336,7 @@
     "category": "New Menu",
     "youtubeId": "xNUvkgONOOM",
     "youtubeUrl": "https://www.youtube.com/watch?v=xNUvkgONOOM",
-    "thumbnail": "https://i.ytimg.com/vi/xNUvkgONOOM/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/xNUvkgONOOM.webp",
     "featured": false,
     "recommended": false,
     "description": "A versatile sweet-savory-tangy Korean soy pickling brine and three easy pickle recipes using cherry tomatoes, spinach, and cucumbers.\nIncludes 10 measured ingredients and step-by-step instructions.",
@@ -2161,7 +2413,7 @@
     "category": "New Menu",
     "youtubeId": "sRQxVQ5-NNA",
     "youtubeUrl": "https://www.youtube.com/watch?v=sRQxVQ5-NNA",
-    "thumbnail": "https://i.ytimg.com/vi/sRQxVQ5-NNA/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/sRQxVQ5-NNA.webp",
     "featured": false,
     "recommended": false,
     "description": "Crisp, juicy Korean cubed radish kimchi tossed in a rich flour-paste chili seasoning with salted shrimp and anchovy fish sauce.\nIncludes 14 measured ingredients and step-by-step instructions.",
@@ -2248,7 +2500,7 @@
     "category": "New Menu",
     "youtubeId": "IGikNAE92Ls",
     "youtubeUrl": "https://www.youtube.com/watch?v=IGikNAE92Ls",
-    "thumbnail": "https://i.ytimg.com/vi/IGikNAE92Ls/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/IGikNAE92Ls.webp",
     "featured": false,
     "recommended": false,
     "description": "A clever zero-effort fried rice made by breaking up and pan-frying leftover soy bulgogi or spicy crab mayo gimbap rolls in hot oil.\nIncludes 4 measured ingredients and step-by-step instructions.",
@@ -2290,7 +2542,7 @@
     "category": "New Menu",
     "youtubeId": "b0VqL4-dSPM",
     "youtubeUrl": "https://www.youtube.com/watch?v=b0VqL4-dSPM",
-    "thumbnail": "https://i.ytimg.com/vi/b0VqL4-dSPM/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/b0VqL4-dSPM.webp",
     "featured": false,
     "recommended": false,
     "description": "Retro Korean pub-style creamy cabbage slaw with julienned ham and carrots dressed in sweet-tangy mayonnaise and heavy cream.\nIncludes 9 measured ingredients and step-by-step instructions.",
@@ -2353,7 +2605,7 @@
     "category": "New Menu",
     "youtubeId": "sw2YbfPbHk0",
     "youtubeUrl": "https://www.youtube.com/watch?v=sw2YbfPbHk0",
-    "thumbnail": "https://i.ytimg.com/vi/sw2YbfPbHk0/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/sw2YbfPbHk0.webp",
     "featured": false,
     "recommended": false,
     "description": "Two fun upgrades for convenience store bento boxes, turning dakgalbi or pork rice bentos into sizzling pan-fried rice.\nIncludes 6 measured ingredients and step-by-step instructions.",
@@ -2407,7 +2659,7 @@
     "category": "New Menu",
     "youtubeId": "Xhv99PA2OEI",
     "youtubeUrl": "https://www.youtube.com/watch?v=Xhv99PA2OEI",
-    "thumbnail": "https://i.ytimg.com/vi/Xhv99PA2OEI/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/Xhv99PA2OEI.webp",
     "featured": false,
     "recommended": false,
     "description": "Ultra-easy Korean beer snack made by topping crunchy shrimp chips with mixed convenience store corn and crab-macaroni salads.\nIncludes 4 measured ingredients and step-by-step instructions.",
@@ -2446,7 +2698,7 @@
     "category": "New Menu",
     "youtubeId": "lqCzPHUu-3E",
     "youtubeUrl": "https://www.youtube.com/watch?v=lqCzPHUu-3E",
-    "thumbnail": "https://i.ytimg.com/vi/lqCzPHUu-3E/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/lqCzPHUu-3E.webp",
     "featured": false,
     "recommended": false,
     "description": "A super easy crunchy snack made by crisping instant ramen noodles in the microwave, lightly dusted with sugar and served with tangy-spicy chogochujang dip for beer.\nIncludes 3 measured ingredients and step-by-step instructions.",
@@ -2482,7 +2734,7 @@
     "category": "New Menu",
     "youtubeId": "FQPtD59Imqo",
     "youtubeUrl": "https://www.youtube.com/watch?v=FQPtD59Imqo",
-    "thumbnail": "https://i.ytimg.com/vi/FQPtD59Imqo/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/FQPtD59Imqo.webp",
     "featured": false,
     "recommended": false,
     "description": "A punchy, savory-spicy dipping sauce with finely chopped Cheongyang chili peppers and creamy mayonnaise in three variations—classic, soy sauce, and wasabi—perfect for dried snacks and beer.\nIncludes 19 measured ingredients and step-by-step instructions.",
@@ -2594,7 +2846,7 @@
     "category": "New Menu",
     "youtubeId": "wDVYtePSF_Q",
     "youtubeUrl": "https://www.youtube.com/watch?v=wDVYtePSF_Q",
-    "thumbnail": "https://i.ytimg.com/vi/wDVYtePSF_Q/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/wDVYtePSF_Q.webp",
     "featured": false,
     "recommended": false,
     "description": "A comforting, savory noodle soup made with mild instant ramyun, fresh mussels, and a touch of soybean paste for a deep, clean seafood broth.\nIncludes 7 measured ingredients and step-by-step instructions.",
@@ -2648,7 +2900,7 @@
     "category": "New Menu",
     "youtubeId": "pTvMsM2v1tg",
     "youtubeUrl": "https://www.youtube.com/watch?v=pTvMsM2v1tg",
-    "thumbnail": "https://i.ytimg.com/vi/pTvMsM2v1tg/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/pTvMsM2v1tg.webp",
     "featured": false,
     "recommended": false,
     "description": "Juicy sliced tomatoes stir-fried in fragrant green onion oil with savory soy and oyster sauces, tossed with fluffy scrambled eggs for a quick, flavorful side dish.\nIncludes 10 measured ingredients and step-by-step instructions.",
@@ -2718,7 +2970,7 @@
     "category": "New Menu",
     "youtubeId": "8l9H8FlhiOo",
     "youtubeUrl": "https://www.youtube.com/watch?v=8l9H8FlhiOo",
-    "thumbnail": "https://i.ytimg.com/vi/8l9H8FlhiOo/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/8l9H8FlhiOo.webp",
     "featured": false,
     "recommended": false,
     "description": "Two delicious mussel soup recipes—a classic spicy Korean broth with green onion and Cheongyang peppers, and a rich evening-style white wine mussel soup finished with tomatoes, garlic, and butter.\nIncludes 15 measured ingredients and step-by-step instructions.",
@@ -2814,7 +3066,7 @@
     "category": "New Menu",
     "youtubeId": "wfm951HEpGU",
     "youtubeUrl": "https://www.youtube.com/watch?v=wfm951HEpGU",
-    "thumbnail": "https://i.ytimg.com/vi/wfm951HEpGU/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/wfm951HEpGU.webp",
     "featured": false,
     "recommended": false,
     "description": "A vibrant, crispy Korean chive pancake packed with garlic chives, julienned carrots, spicy Cheongyang peppers, and umami dried shrimp, paired with a sweet-tangy soy dipping sauce.\nIncludes 12 measured ingredients and step-by-step instructions.",
@@ -2889,7 +3141,7 @@
     "category": "New Menu",
     "youtubeId": "bLprteo75gY",
     "youtubeUrl": "https://www.youtube.com/watch?v=bLprteo75gY",
-    "thumbnail": "https://i.ytimg.com/vi/bLprteo75gY/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/bLprteo75gY.webp",
     "featured": false,
     "recommended": false,
     "description": "An upgraded instant noodle soup brimming with fresh Manila clams, dried seaweed, soybean paste, and a hint of anchovy sauce for an ultra-refreshing, deeply savory broth.\nIncludes 10 measured ingredients and step-by-step instructions.",
@@ -2955,7 +3207,7 @@
     "category": "New Menu",
     "youtubeId": "eIo2BaE6LxI",
     "youtubeUrl": "https://www.youtube.com/watch?v=eIo2BaE6LxI",
-    "thumbnail": "https://i.ytimg.com/vi/eIo2BaE6LxI/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/eIo2BaE6LxI.webp",
     "featured": false,
     "recommended": false,
     "description": "Restaurant-style kimchi fried rice featuring caramelized soy sauce, savory sausages, fragrant green onion oil, and fluffy rice grains topped with a fried egg, sesame seeds, and seaweed flakes.\nIncludes 11 measured ingredients and step-by-step instructions.",
@@ -3029,7 +3281,7 @@
     "category": "New Menu",
     "youtubeId": "81gLJ5kRu4Y",
     "youtubeUrl": "https://www.youtube.com/watch?v=81gLJ5kRu4Y",
-    "thumbnail": "https://i.ytimg.com/vi/81gLJ5kRu4Y/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/81gLJ5kRu4Y.webp",
     "featured": false,
     "recommended": false,
     "description": "A crisp, raw seasoned spinach salad tossed with fresh garlic, spicy Cheongyang peppers, sesame oil, and savory seasonings—specifically designed to wrap around grilled pork.\nIncludes 8 measured ingredients and step-by-step instructions.",
@@ -3087,7 +3339,7 @@
     "category": "New Menu",
     "youtubeId": "RVfSeUZ8XkY",
     "youtubeUrl": "https://www.youtube.com/watch?v=RVfSeUZ8XkY",
-    "thumbnail": "https://i.ytimg.com/vi/RVfSeUZ8XkY/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/RVfSeUZ8XkY.webp",
     "featured": false,
     "recommended": false,
     "description": "A classic Korean comfort dish where fist-sized chunks of pork shoulder and sour kimchi are slow-braised in a savory-spicy broth until melt-in-your-mouth tender.\nIncludes 11 measured ingredients and step-by-step instructions.",
@@ -3160,7 +3412,7 @@
     "category": "New Menu",
     "youtubeId": "4TnaTTg1R_Q",
     "youtubeUrl": "https://www.youtube.com/watch?v=4TnaTTg1R_Q",
-    "thumbnail": "https://i.ytimg.com/vi/4TnaTTg1R_Q/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/4TnaTTg1R_Q.webp",
     "featured": false,
     "recommended": false,
     "description": "Savory, garlicky stir-fried Manila clams with spicy Sichuan chili peppers, presented in three ways—classic oil-steamed, butter-enriched makgeolli, and aromatic cheongju—plus a tangy dipping sauce.\nIncludes 21 measured ingredients and step-by-step instructions.",
@@ -3281,7 +3533,7 @@
     "category": "New Menu",
     "youtubeId": "xecKUiZBCtM",
     "youtubeUrl": "https://www.youtube.com/watch?v=xecKUiZBCtM",
-    "thumbnail": "https://i.ytimg.com/vi/xecKUiZBCtM/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/xecKUiZBCtM.webp",
     "featured": false,
     "recommended": false,
     "description": "A beloved Korean side dish of tender shredded dried squid coated in mayonnaise and tossed in a glossy, sweet-and-spicy gochujang glaze.\nIncludes 9 measured ingredients and step-by-step instructions.",
@@ -3340,7 +3592,7 @@
     "category": "New Menu",
     "youtubeId": "zRg4nxIv3j8",
     "youtubeUrl": "https://www.youtube.com/watch?v=zRg4nxIv3j8",
-    "thumbnail": "https://i.ytimg.com/vi/zRg4nxIv3j8/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/zRg4nxIv3j8.webp",
     "featured": false,
     "recommended": false,
     "description": "Chewy udon noodles stir-fried with pork loin, crisp cabbage, onions, and carrots in a sweet-tangy soy sauce, topped with creamy mayonnaise, smoky anchovy powder, and chives.\nIncludes 14 measured ingredients and step-by-step instructions.",
@@ -3426,7 +3678,7 @@
     "category": "New Menu",
     "youtubeId": "ffuakdFmuh4",
     "youtubeUrl": "https://www.youtube.com/watch?v=ffuakdFmuh4",
-    "thumbnail": "https://i.ytimg.com/vi/ffuakdFmuh4/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/ffuakdFmuh4.webp",
     "featured": false,
     "recommended": false,
     "description": "A rich, comforting everyday Korean stew simmered with anchovy broth, earthy soybean paste, tender summer squash, oyster mushrooms, tofu, and spicy peppers.\nIncludes 11 measured ingredients and step-by-step instructions.",
@@ -3498,7 +3750,7 @@
     "category": "New Menu",
     "youtubeId": "NNZ5jI_RQjI",
     "youtubeUrl": "https://www.youtube.com/watch?v=NNZ5jI_RQjI",
-    "thumbnail": "https://i.ytimg.com/vi/NNZ5jI_RQjI/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/NNZ5jI_RQjI.webp",
     "featured": false,
     "recommended": false,
     "description": "Fragrant, deeply spiced curry rice enhanced with cumin, caramelized onions, and hard-boiled eggs pan-roasted until golden and nutty.\nIncludes 10 measured ingredients and step-by-step instructions.",
@@ -3566,7 +3818,7 @@
     "category": "New Menu",
     "youtubeId": "nAfB4wPN0f4",
     "youtubeUrl": "https://www.youtube.com/watch?v=nAfB4wPN0f4",
-    "thumbnail": "https://i.ytimg.com/vi/nAfB4wPN0f4/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/nAfB4wPN0f4.webp",
     "featured": false,
     "recommended": false,
     "description": "A foolproof guide to boiling eggs to your exact yolk preference—with vinegar and salt to keep shells intact and an ice bath for effortless peeling.\nIncludes 3 measured ingredients and step-by-step instructions.",
@@ -3603,7 +3855,7 @@
     "category": "New Menu",
     "youtubeId": "hEBT2uGjy6o",
     "youtubeUrl": "https://www.youtube.com/watch?v=hEBT2uGjy6o",
-    "thumbnail": "https://i.ytimg.com/vi/hEBT2uGjy6o/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/hEBT2uGjy6o.webp",
     "featured": false,
     "recommended": false,
     "description": "A silky, naturally sweet porridge made from blended raw chestnuts and tender diced chestnut pieces thickened gently with rice flour.\nIncludes 6 measured ingredients and step-by-step instructions.",
@@ -3654,7 +3906,7 @@
     "category": "New Menu",
     "youtubeId": "G2kylWhMw5s",
     "youtubeUrl": "https://www.youtube.com/watch?v=G2kylWhMw5s",
-    "thumbnail": "https://i.ytimg.com/vi/G2kylWhMw5s/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/G2kylWhMw5s.webp",
     "featured": false,
     "recommended": false,
     "description": "Chewy hand-torn wheat dough cooked in a bold, spicy anchovy-kimchi broth loaded with summer squash, green onions, and tangy aged kimchi.\nIncludes 15 measured ingredients and step-by-step instructions.",
@@ -3745,7 +3997,7 @@
     "category": "New Menu",
     "youtubeId": "5iRPP3nqCJE",
     "youtubeUrl": "https://www.youtube.com/watch?v=5iRPP3nqCJE",
-    "thumbnail": "https://i.ytimg.com/vi/5iRPP3nqCJE/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/5iRPP3nqCJE.webp",
     "featured": false,
     "recommended": false,
     "description": "Tender slow-braised pork rear leg simmered with dark soy, lao chou, oyster sauce, and hard-boiled eggs for hours, served over steamed rice with shredded perilla leaves and a punchy chili-vinegar sauce.\nIncludes 17 measured ingredients and step-by-step instructions.",
@@ -3843,7 +4095,7 @@
     "category": "New Menu",
     "youtubeId": "HIz6eyE80V4",
     "youtubeUrl": "https://www.youtube.com/watch?v=HIz6eyE80V4",
-    "thumbnail": "https://i.ytimg.com/vi/HIz6eyE80V4/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/HIz6eyE80V4.webp",
     "featured": false,
     "recommended": false,
     "description": "A surprisingly rich and savory noodle soup featuring stir-fried ground pork, instant ramyun, a velvety blended chestnut puree, and egg ribbons finished with sesame oil.\nIncludes 12 measured ingredients and step-by-step instructions.",
@@ -3921,7 +4173,7 @@
     "category": "New Menu",
     "youtubeId": "zikhPxKgyJI",
     "youtubeUrl": "https://www.youtube.com/watch?v=zikhPxKgyJI",
-    "thumbnail": "https://i.ytimg.com/vi/zikhPxKgyJI/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/zikhPxKgyJI.webp",
     "featured": false,
     "recommended": false,
     "description": "Savory-sweet beef chuck bulgogi tucked inside a soft steamed bun with melted mozzarella, ketchup, and a zesty pickled radish and Cheongyang pepper mayo sauce.\nIncludes 17 measured ingredients and step-by-step instructions.",
@@ -4020,7 +4272,7 @@
     "category": "New Menu",
     "youtubeId": "7ThPQ-Wiw0Q",
     "youtubeUrl": "https://www.youtube.com/watch?v=7ThPQ-Wiw0Q",
-    "thumbnail": "https://i.ytimg.com/vi/7ThPQ-Wiw0Q/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/7ThPQ-Wiw0Q.webp",
     "featured": false,
     "recommended": false,
     "description": "A vibrant, velvety porridge made from boiled and pureed sweet carrots thickened with wet rice flour, lightly salted and topped with whole sweet red beans.\nIncludes 6 measured ingredients and step-by-step instructions.",
@@ -4072,7 +4324,7 @@
     "category": "New Menu",
     "youtubeId": "h7NFHq9QeeU",
     "youtubeUrl": "https://www.youtube.com/watch?v=h7NFHq9QeeU",
-    "thumbnail": "https://i.ytimg.com/vi/h7NFHq9QeeU/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/h7NFHq9QeeU.webp",
     "featured": false,
     "recommended": false,
     "description": "A nostalgic Korean street-style noodle soup with thick udon noodles steeped in a deeply savory smoked anchovy broth, garnished with fried tofu, fish cake, crab stick, seaweed, and crown daisy.\nIncludes 21 measured ingredients and step-by-step instructions.",
@@ -4186,7 +4438,7 @@
     "category": "New Menu",
     "youtubeId": "HSPOnMZNoY4",
     "youtubeUrl": "https://www.youtube.com/watch?v=HSPOnMZNoY4",
-    "thumbnail": "https://i.ytimg.com/vi/HSPOnMZNoY4/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/HSPOnMZNoY4.webp",
     "featured": false,
     "recommended": false,
     "description": "Irresistibly crunchy golden chips made from deep-fried leftover dumpling wrappers tossed in sweet cinnamon brown sugar—amazing alongside spicy tteokbokki or as a snack.\nIncludes 4 measured ingredients and step-by-step instructions.",
@@ -4227,7 +4479,7 @@
     "category": "New Menu",
     "youtubeId": "udirCMIxs_c",
     "youtubeUrl": "https://www.youtube.com/watch?v=udirCMIxs_c",
-    "thumbnail": "https://i.ytimg.com/vi/udirCMIxs_c/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/udirCMIxs_c.webp",
     "featured": false,
     "recommended": false,
     "description": "A hearty, fiery stew built on toasted gochujang in sesame oil, simmered with tender potato chunks, thin-sliced pork belly, oyster mushrooms, and savory anchovy sauce.\nIncludes 15 measured ingredients and step-by-step instructions.",
@@ -4315,7 +4567,7 @@
     "category": "New Menu",
     "youtubeId": "F3C8-uEMixU",
     "youtubeUrl": "https://www.youtube.com/watch?v=F3C8-uEMixU",
-    "thumbnail": "https://i.ytimg.com/vi/F3C8-uEMixU/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/F3C8-uEMixU.webp",
     "featured": false,
     "recommended": false,
     "description": "A crunchy, satisfying homemade burger stacked with double deep-fried pork patties, fresh lettuce, juicy tomato, crisp onion, and a creamy sweet-tangy fresh garlic mayo sauce.\nIncludes 16 measured ingredients and step-by-step instructions.",
@@ -4409,7 +4661,7 @@
     "category": "New Menu",
     "youtubeId": "2sUjx8PE_vg",
     "youtubeUrl": "https://www.youtube.com/watch?v=2sUjx8PE_vg",
-    "thumbnail": "https://i.ytimg.com/vi/2sUjx8PE_vg/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/2sUjx8PE_vg.webp",
     "featured": false,
     "recommended": false,
     "description": "A restaurant-style fiery jjamppong noodle soup made in one pan by stir-frying rear-leg pork and crisp vegetables with scorched soy sauce and two kinds of red pepper powder.\nIncludes 16 measured ingredients and step-by-step instructions.",
@@ -4504,7 +4756,7 @@
     "category": "New Menu",
     "youtubeId": "JmiW-dD1RqM",
     "youtubeUrl": "https://www.youtube.com/watch?v=JmiW-dD1RqM",
-    "thumbnail": "https://i.ytimg.com/vi/JmiW-dD1RqM/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/JmiW-dD1RqM.webp",
     "featured": false,
     "recommended": false,
     "description": "One of Korea's classic festive tricolor side dishes—earthy, tender bracken fern sautéed in fragrant perilla oil with garlic, green onions, soup soy sauce, and rice water.\nIncludes 10 measured ingredients and step-by-step instructions.",
@@ -4573,7 +4825,7 @@
     "category": "New Menu",
     "youtubeId": "2vrJR3ZpRf0",
     "youtubeUrl": "https://www.youtube.com/watch?v=2vrJR3ZpRf0",
-    "thumbnail": "https://i.ytimg.com/vi/2vrJR3ZpRf0/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/2vrJR3ZpRf0.webp",
     "featured": false,
     "recommended": false,
     "description": "Tender, aromatic balloon flower roots soaked in salt water to remove bitterness, then sautéed in sesame scallion oil with garlic, rice water, and freshly ground sesame seeds.\nIncludes 9 measured ingredients and step-by-step instructions.",
@@ -4640,7 +4892,7 @@
     "category": "New Menu",
     "youtubeId": "37-BCf85bHk",
     "youtubeUrl": "https://www.youtube.com/watch?v=37-BCf85bHk",
-    "thumbnail": "https://i.ytimg.com/vi/37-BCf85bHk/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/37-BCf85bHk.webp",
     "featured": false,
     "recommended": false,
     "description": "Classic celebratory LA-style beef short ribs marinated in a sweet-savory blend of soy sauce, brown sugar, mirin, garlic, ginger, and sesame oil, then braised and caramelized in a pan.\nIncludes 10 measured ingredients and step-by-step instructions.",
@@ -4706,7 +4958,7 @@
     "category": "New Menu",
     "youtubeId": "tD8ApzPsDx8",
     "youtubeUrl": "https://www.youtube.com/watch?v=tD8ApzPsDx8",
-    "thumbnail": "https://i.ytimg.com/vi/tD8ApzPsDx8/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/tD8ApzPsDx8.webp",
     "featured": false,
     "recommended": false,
     "description": "Sweet, vibrant spinach briefly blanched in salted water, squeezed dry, and seasoned simply with soup soy sauce, minced garlic, sesame oil, and freshly ground sesame seeds.\nIncludes 7 measured ingredients and step-by-step instructions.",
@@ -4763,7 +5015,7 @@
     "category": "New Menu",
     "youtubeId": "fEYJSPSGaLI",
     "youtubeUrl": "https://www.youtube.com/watch?v=fEYJSPSGaLI",
-    "thumbnail": "https://i.ytimg.com/vi/fEYJSPSGaLI/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/fEYJSPSGaLI.webp",
     "featured": false,
     "recommended": false,
     "description": "Chewy kalguksu noodles smothered in a smoky, bold Chinese-Korean spicy pork sauce stir-fried with ground rear-leg pork, gochujang, soybean paste, and charred vegetables.\nIncludes 20 measured ingredients and step-by-step instructions.",
@@ -4880,7 +5132,7 @@
     "category": "New Menu",
     "youtubeId": "GpEiUb20IFo",
     "youtubeUrl": "https://www.youtube.com/watch?v=GpEiUb20IFo",
-    "thumbnail": "https://i.ytimg.com/vi/GpEiUb20IFo/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/GpEiUb20IFo.webp",
     "featured": false,
     "recommended": false,
     "description": "A Korean-style burger stacked with juicy, sweet-savory ground beef tteokgalbi patties, crisp lettuce, cheddar cheese, thinly sliced onion, ketchup, and mayonnaise on a toasted buttered bun.\nIncludes 17 measured ingredients and step-by-step instructions.",
@@ -4977,7 +5229,7 @@
     "category": "New Menu",
     "youtubeId": "HIma0ha9F-I",
     "youtubeUrl": "https://www.youtube.com/watch?v=HIma0ha9F-I",
-    "thumbnail": "https://i.ytimg.com/vi/HIma0ha9F-I/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/HIma0ha9F-I.webp",
     "featured": false,
     "recommended": false,
     "description": "Refreshing chilled pressed pork slices paired with sweet-tangy garlic dressing, crisp scallions, and homemade chili oil, plus a crispy chicken thigh variation.\nIncludes 26 measured ingredients and step-by-step instructions.",
@@ -5126,7 +5378,7 @@
     "category": "New Menu",
     "youtubeId": "dKD_C-1XklE",
     "youtubeUrl": "https://www.youtube.com/watch?v=dKD_C-1XklE",
-    "thumbnail": "https://i.ytimg.com/vi/dKD_C-1XklE/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/dKD_C-1XklE.webp",
     "featured": false,
     "recommended": false,
     "description": "A comforting, warming Korean fish cake hot pot simmered in rich anchovy-kelp broth with skewers, rice cakes, quail eggs, and fresh vegetables.\nIncludes 27 measured ingredients and step-by-step instructions.",
@@ -5271,7 +5523,7 @@
     "category": "New Menu",
     "youtubeId": "SZp5fTHZnmc",
     "youtubeUrl": "https://www.youtube.com/watch?v=SZp5fTHZnmc",
-    "thumbnail": "https://i.ytimg.com/vi/SZp5fTHZnmc/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/SZp5fTHZnmc.webp",
     "featured": false,
     "recommended": false,
     "description": "Savory Korean pork dumplings packed with juicy ground pork, glass noodles, mung bean sprouts, tofu, garlic chives, and aromatic seasonings.\nIncludes 18 measured ingredients and step-by-step instructions.",
@@ -5377,7 +5629,7 @@
     "category": "New Menu",
     "youtubeId": "t63aSsdvZKs",
     "youtubeUrl": "https://www.youtube.com/watch?v=t63aSsdvZKs",
-    "thumbnail": "https://i.ytimg.com/vi/t63aSsdvZKs/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/t63aSsdvZKs.webp",
     "featured": false,
     "recommended": false,
     "description": "A clean, briny, and mildly spicy Korean mussel soup simmered in an aromatic vegetable broth with a bright touch of vinegar.\nIncludes 9 measured ingredients and step-by-step instructions.",
@@ -5442,7 +5694,7 @@
     "category": "New Menu",
     "youtubeId": "wpUsg7f-F4o",
     "youtubeUrl": "https://www.youtube.com/watch?v=wpUsg7f-F4o",
-    "thumbnail": "https://i.ytimg.com/vi/wpUsg7f-F4o/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/wpUsg7f-F4o.webp",
     "featured": false,
     "recommended": false,
     "description": "A hearty, spicy rice-stealing Korean stew loaded with tender sliced potatoes, mashed canned ham, onions, and a savory gochujang-doenjang broth.\nIncludes 12 measured ingredients and step-by-step instructions.",
@@ -5518,7 +5770,7 @@
     "category": "New Menu",
     "youtubeId": "vG07DHeNH9c",
     "youtubeUrl": "https://www.youtube.com/watch?v=vG07DHeNH9c",
-    "thumbnail": "https://i.ytimg.com/vi/vG07DHeNH9c/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/vG07DHeNH9c.webp",
     "featured": false,
     "recommended": false,
     "description": "A comforting, savory Korean beef and radish soup enriched with sesame oil and anchovy fish sauce, plus a variation with button mushrooms and egg ribbons.\nIncludes 25 measured ingredients and step-by-step instructions.",
@@ -5655,7 +5907,7 @@
     "category": "New Menu",
     "youtubeId": "3XYDL0oV9HQ",
     "youtubeUrl": "https://www.youtube.com/watch?v=3XYDL0oV9HQ",
-    "thumbnail": "https://i.ytimg.com/vi/3XYDL0oV9HQ/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/3XYDL0oV9HQ.webp",
     "featured": false,
     "recommended": false,
     "description": "Rich instant ramyun elevated with a whole snow crab, soaked seaweed, and a savory stir-fried doenjang-chili seasoning paste.\nIncludes 10 measured ingredients and step-by-step instructions.",
@@ -5724,7 +5976,7 @@
     "category": "New Menu",
     "youtubeId": "j0-_vTbLALM",
     "youtubeUrl": "https://www.youtube.com/watch?v=j0-_vTbLALM",
-    "thumbnail": "https://i.ytimg.com/vi/j0-_vTbLALM/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/j0-_vTbLALM.webp",
     "featured": false,
     "recommended": false,
     "description": "Velvety homemade potato soup blended with caramelized onions and milk, topped with crispy butter-toasted bread croutons.\nIncludes 11 measured ingredients and step-by-step instructions.",
@@ -5798,7 +6050,7 @@
     "category": "New Menu",
     "youtubeId": "FI6iypOkNUg",
     "youtubeUrl": "https://www.youtube.com/watch?v=FI6iypOkNUg",
-    "thumbnail": "https://i.ytimg.com/vi/FI6iypOkNUg/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/FI6iypOkNUg.webp",
     "featured": false,
     "recommended": false,
     "description": "A complete guide to deep-flavored Korean anchovy broth with three noodle soup styles—Busan-style, classic, and freestyle—plus soy-braised eggs made from leftover broth solids.\nIncludes 50 measured ingredients and step-by-step instructions.",
@@ -6055,194 +6307,13 @@
     "searchKeywordsKo": "멸치국수 잔치국수 멸치육수 양념장 부산식국수 달걀조림 계란조림"
   },
   {
-    "id": "K55CPyYTUJI",
-    "title": "Easy Homemade Napa Cabbage Kimchi (Kimjang Kimchi)",
-    "shortTitle": "Homemade Kimchi",
-    "category": "New Menu",
-    "youtubeId": "K55CPyYTUJI",
-    "youtubeUrl": "https://www.youtube.com/watch?v=K55CPyYTUJI",
-    "thumbnail": "https://i.ytimg.com/vi/K55CPyYTUJI/hqdefault.jpg",
-    "featured": false,
-    "recommended": false,
-    "description": "A streamlined guide to making authentic Korean kimjang kimchi at home, covering brining napa cabbage, classic kimchi paste, North Korean-style water kimchi, and quick sliced mak-kimchi.\nIncludes 33 measured ingredients and step-by-step instructions.",
-    "ingredients": [
-      {
-        "name": "[Napa Cabbage Kimchi] Brined napa cabbage",
-        "amount": "12kg"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Fresh oysters",
-        "amount": "1kg"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Water (for rice paste)",
-        "amount": "1.5L"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Glutinous rice flour",
-        "amount": "100g"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Beef seasoning powder (Dashida)",
-        "amount": "2 tbsp (20g)"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] MSG",
-        "amount": "2 tbsp (20g)"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Coarse red pepper powder",
-        "amount": "750g"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Minced garlic",
-        "amount": "500g"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Salted fermented shrimp (Saeujeot)",
-        "amount": "350g"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Minced ginger",
-        "amount": "25g"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Anchovy fish sauce",
-        "amount": "500g"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Fine salt",
-        "amount": "75g"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Sugar",
-        "amount": "200g"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Korean radish",
-        "amount": "1.5kg"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Scallions",
-        "amount": "700g"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Red mustard greens",
-        "amount": "500g"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Green mustard greens",
-        "amount": "700g"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Young radish greens",
-        "amount": "6 stems"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Carrot",
-        "amount": "1/3 pc (80g)"
-      },
-      {
-        "name": "[Napa Cabbage Kimchi] Water dropwort (Minari)",
-        "amount": "200g"
-      },
-      {
-        "name": "[Brining Cabbage] Napa cabbage",
-        "amount": "3 heads"
-      },
-      {
-        "name": "[Brining Cabbage] Coarse sea salt (for brine)",
-        "amount": "3 cups"
-      },
-      {
-        "name": "[Brining Cabbage] Coarse sea salt (for rubbing)",
-        "amount": "to taste"
-      },
-      {
-        "name": "[Brining Cabbage] Water",
-        "amount": "3L"
-      },
-      {
-        "name": "[North Korean Kimchi] Coarse sea salt",
-        "amount": "1/2 cup"
-      },
-      {
-        "name": "[North Korean Kimchi] Water",
-        "amount": "1L"
-      },
-      {
-        "name": "[North Korean Kimchi] Kimchi paste",
-        "amount": "to taste"
-      },
-      {
-        "name": "[North Korean Kimchi] Brined napa cabbage",
-        "amount": "1 1/2 heads"
-      },
-      {
-        "name": "[Mak-Kimchi] Napa cabbage",
-        "amount": "1/2 head"
-      },
-      {
-        "name": "[Mak-Kimchi] Korean radish",
-        "amount": "1/3 pc (300g)"
-      },
-      {
-        "name": "[Mak-Kimchi] Coarse sea salt",
-        "amount": "1/2 cup"
-      },
-      {
-        "name": "[Mak-Kimchi] Salt water",
-        "amount": "2 cups (360g)"
-      },
-      {
-        "name": "[Mak-Kimchi] Kimchi paste",
-        "amount": "to taste"
-      }
-    ],
-    "steps": [
-      "[Napa Cabbage Kimchi] Dissolve the glutinous rice flour in water.",
-      "[Napa Cabbage Kimchi] Pour the mixture into a pot and cook over medium heat, scraping the bottom continuously.",
-      "[Napa Cabbage Kimchi] Stir 2 tbsp of beef seasoning powder into the glutinous rice paste.",
-      "[Napa Cabbage Kimchi] Once the paste thickens, mix in the coarse red pepper powder and MSG.",
-      "[Napa Cabbage Kimchi] Julienne the Korean radish using a mandoline.",
-      "[Napa Cabbage Kimchi] Toss the julienned radish with fine salt, anchovy fish sauce, and salted fermented shrimp to season and brine.",
-      "[Napa Cabbage Kimchi] Trim the roots off the mustard greens and cut the stems into 3cm lengths and the leaves into 2cm lengths.",
-      "[Napa Cabbage Kimchi] Cut the young radish greens and scallions into 3cm lengths.",
-      "[Napa Cabbage Kimchi] Julienne the carrot using a mandoline.",
-      "[Napa Cabbage Kimchi] Mix the prepared vegetables with the brined radish, soaked red pepper powder paste, minced garlic, minced ginger, and sugar.",
-      "[Napa Cabbage Kimchi] Spread a thin layer of kimchi paste between each leaf of the brined napa cabbage.",
-      "[Napa Cabbage Kimchi] Once evenly coated, shape the cabbage neatly and wrap it with an outer leaf to keep the filling inside.",
-      "[Napa Cabbage Kimchi] Pack the cabbages tightly into a kimchi container, pressing down firmly to remove air pockets.",
-      "[Napa Cabbage Kimchi] Once filled, cover the top with remaining brined outer cabbage leaves for storage.",
-      "[Brining Cabbage] Trim the base of the napa cabbage and remove the tough outer leaves.",
-      "[Brining Cabbage] Cut each cabbage head in half lengthwise.",
-      "[Brining Cabbage] Dissolve coarse sea salt in water in a large pot or basin to make a brine.",
-      "[Brining Cabbage] Rub coarse sea salt evenly onto the thick white stem portions of the cabbage.",
-      "[Brining Cabbage] Dip the salted cabbage into the brine so all leaves are evenly wetted.",
-      "[Brining Cabbage] Place the cabbages cut-side up inside a large kimjang brining bag.",
-      "[Brining Cabbage] Flip and rotate the cabbages periodically so they brine evenly.",
-      "[North Korean Kimchi] Dissolve coarse sea salt in water in a large bowl.",
-      "[North Korean Kimchi] Once the salt dissolves, stir in the kimchi paste.",
-      "[North Korean Kimchi] Dip the brined napa cabbage into the seasoned kimchi water to coat evenly.",
-      "[North Korean Kimchi] Pack the cabbage into a container and pour the seasoned kimchi liquid over it to ferment.",
-      "[Mak-Kimchi] Cut the napa cabbage and radish into bite-sized pieces and toss with coarse sea salt and salt water.",
-      "[Mak-Kimchi] Toss occasionally until evenly brined.",
-      "[Mak-Kimchi] Rinse the brined cabbage and radish in cold water to remove excess saltiness and drain.",
-      "[Mak-Kimchi] Toss thoroughly with kimchi paste and pack into a container for storage."
-    ],
-    "categories": [
-      "New Menu"
-    ],
-    "searchKeywordsKo": "김장 김장김치 배추김치 배추절이기 이북식김치 막김치 김치"
-  },
-  {
     "id": "5eQ1rf642QI",
     "title": "Tofu with Pork and Stir-Fried Kimchi (Dubu Kimchi)",
     "shortTitle": "Tofu with Kimchi",
     "category": "New Menu",
     "youtubeId": "5eQ1rf642QI",
     "youtubeUrl": "https://www.youtube.com/watch?v=5eQ1rf642QI",
-    "thumbnail": "https://i.ytimg.com/vi/5eQ1rf642QI/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/5eQ1rf642QI.webp",
     "featured": false,
     "recommended": false,
     "description": "A beloved Korean classic pairing warm, silky blanched tofu with rich, savory kimchi stir-fried alongside caramelized pork belly.\nIncludes 15 measured ingredients and step-by-step instructions.",
@@ -6330,7 +6401,7 @@
     "category": "New Menu",
     "youtubeId": "jeBMJGNgZ34",
     "youtubeUrl": "https://www.youtube.com/watch?v=jeBMJGNgZ34",
-    "thumbnail": "https://i.ytimg.com/vi/jeBMJGNgZ34/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/jeBMJGNgZ34.webp",
     "featured": false,
     "recommended": false,
     "description": "Four flavorful twists on Korean seaweed rice rolls: crispy bacon spicy chili, sweet-savory pork bulgogi, creamy crab mayo, and crunchy braised dried radish gimbap.\nIncludes 42 measured ingredients and step-by-step instructions.",
@@ -6540,7 +6611,7 @@
     "category": "New Menu",
     "youtubeId": "KoBx7EEBohM",
     "youtubeUrl": "https://www.youtube.com/watch?v=KoBx7EEBohM",
-    "thumbnail": "https://i.ytimg.com/vi/KoBx7EEBohM/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/KoBx7EEBohM.webp",
     "featured": false,
     "recommended": false,
     "description": "Five crowd-pleasing side dishes tailored for grilled pork belly: pickled radish salad, pan-simmered doenjang jjigae, seasoned cucumber chili peppers, Caesar salad, and spicy green onion salad.\nIncludes 37 measured ingredients and step-by-step instructions.",
@@ -6733,7 +6804,7 @@
     "category": "New Menu",
     "youtubeId": "10fl2mebYHs",
     "youtubeUrl": "https://www.youtube.com/watch?v=10fl2mebYHs",
-    "thumbnail": "https://i.ytimg.com/vi/10fl2mebYHs/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/10fl2mebYHs.webp",
     "featured": false,
     "recommended": false,
     "description": "Master the art of rolling Korean gimbap with three timeless styles—classic standard gimbap, whole fried-egg gimbap, and savory sausage gimbap—plus homemade pickled radish.\nIncludes 40 measured ingredients and step-by-step instructions.",
@@ -6932,7 +7003,7 @@
     "category": "New Menu",
     "youtubeId": "z-XcuZL80Lc",
     "youtubeUrl": "https://www.youtube.com/watch?v=z-XcuZL80Lc",
-    "thumbnail": "https://i.ytimg.com/vi/z-XcuZL80Lc/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/z-XcuZL80Lc.webp",
     "featured": false,
     "recommended": false,
     "description": "Iconic Korean street-style toasted sandwiches toasted in margarine with fluffy veggie-egg omelets, melted cheese, savory ham, and a signature sprinkle of brown sugar.\nIncludes 20 measured ingredients and step-by-step instructions.",
@@ -7049,7 +7120,7 @@
     "category": "New Menu",
     "youtubeId": "iIL1QMXCoDM",
     "youtubeUrl": "https://www.youtube.com/watch?v=iIL1QMXCoDM",
-    "thumbnail": "https://i.ytimg.com/vi/iIL1QMXCoDM/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/iIL1QMXCoDM.webp",
     "featured": false,
     "recommended": false,
     "description": "Fudgy air-fryer chocolate brownies studded with sweet glazed apples, served alongside a fragrant pot of real apple-infused black tea.\nIncludes 11 measured ingredients and step-by-step instructions.",
@@ -7125,7 +7196,7 @@
     "category": "New Menu",
     "youtubeId": "NGjk_1KQGmI",
     "youtubeUrl": "https://www.youtube.com/watch?v=NGjk_1KQGmI",
-    "thumbnail": "https://i.ytimg.com/vi/NGjk_1KQGmI/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/NGjk_1KQGmI.webp",
     "featured": false,
     "recommended": false,
     "description": "Restaurant-style smoky fried rice made at home by scorching soy sauce in the pan—featuring a classic Chinese egg version and a rich pork belly version.\nIncludes 18 measured ingredients and step-by-step instructions.",
@@ -7234,7 +7305,7 @@
     "category": "New Menu",
     "youtubeId": "kR77WlHRZrs",
     "youtubeUrl": "https://www.youtube.com/watch?v=kR77WlHRZrs",
-    "thumbnail": "https://i.ytimg.com/vi/kR77WlHRZrs/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/kR77WlHRZrs.webp",
     "featured": false,
     "recommended": false,
     "description": "Simple yet deeply aromatic Chinese street-style egg fried rice made with scallion oil, fluffy scrambled eggs, and pan-scorched soy sauce.\nIncludes 7 measured ingredients and step-by-step instructions.",
@@ -7289,7 +7360,7 @@
     "category": "New Menu",
     "youtubeId": "dXN1dlsYdJI",
     "youtubeUrl": "https://www.youtube.com/watch?v=dXN1dlsYdJI",
-    "thumbnail": "https://i.ytimg.com/vi/dXN1dlsYdJI/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/dXN1dlsYdJI.webp",
     "featured": false,
     "recommended": false,
     "description": "Sweet, tangy, and crunchy julienned Korean radish salad seasoned with chili powder, garlic, and green onion—offered in both a clean salt version and a savory anchovy fish sauce version.\nIncludes 17 measured ingredients and step-by-step instructions.",
@@ -7387,7 +7458,7 @@
     "category": "New Menu",
     "youtubeId": "jVH2k4yNi4o",
     "youtubeUrl": "https://www.youtube.com/watch?v=jVH2k4yNi4o",
-    "thumbnail": "https://i.ytimg.com/vi/jVH2k4yNi4o/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/jVH2k4yNi4o.webp",
     "featured": false,
     "recommended": false,
     "description": "Two delicious desserts using glazed apple compote: a tender air-fryer apple cake-pie topped with vanilla ice cream and a quick skillet tortilla Gorgonzola pizza.\nIncludes 17 measured ingredients and step-by-step instructions.",
@@ -7494,7 +7565,7 @@
     "category": "New Menu",
     "youtubeId": "fdW2duLTBLU",
     "youtubeUrl": "https://www.youtube.com/watch?v=fdW2duLTBLU",
-    "thumbnail": "https://i.ytimg.com/vi/fdW2duLTBLU/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/fdW2duLTBLU.webp",
     "featured": false,
     "recommended": false,
     "description": "Golden, crispy Korean zucchini fritters studded with umami-rich dried shrimp and spicy Cheongyang chili peppers—an ideal pairing for rainy days.\nIncludes 6 measured ingredients and step-by-step instructions.",
@@ -7536,192 +7607,13 @@
     "searchKeywordsKo": "애호박전 호박전 건새우 전 부침개 막걸리안주"
   },
   {
-    "id": "1vfJqpklDSI",
-    "title": "Cinnamon Glazed Apple Compote & Toast Variations",
-    "shortTitle": "Glazed Apple Toast",
-    "category": "New Menu",
-    "youtubeId": "1vfJqpklDSI",
-    "youtubeUrl": "https://www.youtube.com/watch?v=1vfJqpklDSI",
-    "thumbnail": "https://i.ytimg.com/vi/1vfJqpklDSI/hqdefault.jpg",
-    "featured": false,
-    "recommended": false,
-    "description": "Sweet cinnamon-scented glazed apple compote simmered with lemon juice and brown sugar, served over buttery crisp toast and rich French toast.\nIncludes 15 measured ingredients and step-by-step instructions.",
-    "ingredients": [
-      {
-        "name": "[Glazed Apple] Apples",
-        "amount": "4 pcs (1kg)"
-      },
-      {
-        "name": "[Glazed Apple] Water",
-        "amount": "2 cups (400g)"
-      },
-      {
-        "name": "[Glazed Apple] Lemon juice",
-        "amount": "1/2 cup (75g)"
-      },
-      {
-        "name": "[Glazed Apple] Brown sugar",
-        "amount": "1 3/4 cups (300g)"
-      },
-      {
-        "name": "[Glazed Apple] Cinnamon powder",
-        "amount": "1/2 tbsp (3g)"
-      },
-      {
-        "name": "[Glazed Apple Toast] White sandwich bread",
-        "amount": "1 slice"
-      },
-      {
-        "name": "[Glazed Apple Toast] Stick butter",
-        "amount": "1/8 stick (10g)"
-      },
-      {
-        "name": "[Glazed Apple Toast] Glazed apple compote",
-        "amount": "1 tbsp (30g)"
-      },
-      {
-        "name": "[Apple French Toast] Egg",
-        "amount": "1 pc (60g)"
-      },
-      {
-        "name": "[Apple French Toast] Milk",
-        "amount": "1/3 cup (60g)"
-      },
-      {
-        "name": "[Apple French Toast] White sandwich bread",
-        "amount": "1 slice"
-      },
-      {
-        "name": "[Apple French Toast] Salt",
-        "amount": "1 pinch"
-      },
-      {
-        "name": "[Apple French Toast] Stick butter (for cooking)",
-        "amount": "1/4 stick (20g)"
-      },
-      {
-        "name": "[Apple French Toast] Stick butter (for topping)",
-        "amount": "1/8 stick (10g)"
-      },
-      {
-        "name": "[Apple French Toast] Glazed apple compote",
-        "amount": "1 tbsp (30g)"
-      }
-    ],
-    "steps": [
-      "[Glazed Apple] Peel and core the apples, then chop them finely.",
-      "[Glazed Apple] Combine the chopped apples, water, lemon juice, brown sugar, and cinnamon powder in a pot and turn on the heat.",
-      "[Glazed Apple] Simmer over high heat for 30 to 40 minutes until reduced and syrupy.",
-      "[Glazed Apple] Turn off the heat once the apples are tender, let cool, and store in an airtight container in the refrigerator.",
-      "[Glazed Apple Toast] Spread butter onto a frying pan.",
-      "[Glazed Apple Toast] Toast the bread until golden brown on both sides.",
-      "[Glazed Apple Toast] Serve topped with glazed apple compote.",
-      "[Apple French Toast] Beat the egg in a glass bowl.",
-      "[Apple French Toast] Stir in the milk and a pinch of salt.",
-      "[Apple French Toast] Soak the bread slice thoroughly in the egg mixture.",
-      "[Apple French Toast] Melt 1/4 stick butter in a frying pan and cook the soaked bread over medium heat until golden brown.",
-      "[Apple French Toast] Plate the French toast and serve with glazed apple compote and a pat of butter on top."
-    ],
-    "categories": [
-      "New Menu"
-    ],
-    "searchKeywordsKo": "사과조림 사과조림토스트 프렌치토스트 사과 토스트 브런치"
-  },
-  {
-    "id": "C3W_z8TTCDw",
-    "title": "Thai-Style Braised Pork Trotter Rice Bowl (Jokbal Deopbap)",
-    "shortTitle": "Braised Jokbal Rice",
-    "category": "New Menu",
-    "youtubeId": "C3W_z8TTCDw",
-    "youtubeUrl": "https://www.youtube.com/watch?v=C3W_z8TTCDw",
-    "thumbnail": "https://i.ytimg.com/vi/C3W_z8TTCDw/hqdefault.jpg",
-    "featured": false,
-    "recommended": false,
-    "description": "Leftover Korean jokbal transformed into a melt-in-your-mouth Southeast Asian-inspired braised pork rice bowl with soy-braised eggs and zesty chili-fish sauce.\nIncludes 14 measured ingredients and step-by-step instructions.",
-    "ingredients": [
-      {
-        "name": "[Rice Bowl] Leftover jokbal (braised pork trotters)",
-        "amount": "3 cups (400g)"
-      },
-      {
-        "name": "[Rice Bowl] Soy sauce",
-        "amount": "1/3 cup (60g)"
-      },
-      {
-        "name": "[Rice Bowl] Brown sugar",
-        "amount": "1/3 cup (45g)"
-      },
-      {
-        "name": "[Rice Bowl] Onion",
-        "amount": "1 cup (120g)"
-      },
-      {
-        "name": "[Rice Bowl] Hard-boiled eggs",
-        "amount": "3 pcs (180g)"
-      },
-      {
-        "name": "[Rice Bowl] Cooked rice",
-        "amount": "200g"
-      },
-      {
-        "name": "[Rice Bowl] Water",
-        "amount": "2L"
-      },
-      {
-        "name": "[Dipping Sauce] Onion",
-        "amount": "1/4 cup (30g)"
-      },
-      {
-        "name": "[Dipping Sauce] Peeled garlic",
-        "amount": "2 cloves (14g)"
-      },
-      {
-        "name": "[Dipping Sauce] Red chili pepper",
-        "amount": "1 pc (12g)"
-      },
-      {
-        "name": "[Dipping Sauce] Cheongyang chili pepper",
-        "amount": "1 pc (7g)"
-      },
-      {
-        "name": "[Dipping Sauce] Fish sauce",
-        "amount": "2 tbsp (18g)"
-      },
-      {
-        "name": "[Dipping Sauce] Sugar",
-        "amount": "3 tbsp (30g)"
-      },
-      {
-        "name": "[Dipping Sauce] Vinegar",
-        "amount": "2 tbsp (20g)"
-      }
-    ],
-    "steps": [
-      "[Jokbal Deopbap] Separate the meat from the bones of the leftover jokbal and chop finely.",
-      "[Jokbal Deopbap] Finely mince the onion.",
-      "[Jokbal Deopbap] Peel the hard-boiled eggs.",
-      "[Jokbal Deopbap] Place the jokbal, soy sauce, brown sugar, onion, and 1L of water (enough to submerge the ingredients) in a pot and bring to a boil.",
-      "[Jokbal Deopbap] When the liquid reduces by half, add 500ml water and continue simmering.",
-      "[Jokbal Deopbap] When the liquid reduces by half again, add another 500ml water along with the boiled eggs and continue simmering.",
-      "[Jokbal Deopbap] Once the pork becomes tender, turn up to high heat, reduce for 5 minutes, and turn off the heat (adjusting water based on pot size and heat).",
-      "[Jokbal Deopbap] Serve steamed rice in a bowl topped with the braised jokbal and braised eggs.",
-      "[Dipping Sauce] Wash and finely mince the onion and peeled garlic.",
-      "[Dipping Sauce] Wash, halve, and finely mince the red chili and Cheongyang chili pepper.",
-      "[Dipping Sauce] Combine all minced ingredients with fish sauce, sugar, and vinegar in a bowl and mix well."
-    ],
-    "categories": [
-      "New Menu"
-    ],
-    "searchKeywordsKo": "족발덮밥 족발 덮밥 카오카무 남은족발활용 한그릇요리"
-  },
-  {
     "id": "fD4wD3GTJq4",
     "title": "Crispy Skillet Cheddar Cheese Toast & One-Bite Cheese Roll",
     "shortTitle": "Crispy Cheese Toast",
     "category": "New Menu",
     "youtubeId": "fD4wD3GTJq4",
     "youtubeUrl": "https://www.youtube.com/watch?v=fD4wD3GTJq4",
-    "thumbnail": "https://i.ytimg.com/vi/fD4wD3GTJq4/hqdefault.jpg",
+    "thumbnail": "/images/thumbnails/fD4wD3GTJq4.webp",
     "featured": false,
     "recommended": false,
     "description": "Heavenly pan-crisped cheddar cheese toast coated directly on the skillet, plus a sweet-and-salty rolled bite-sized toast filled with strawberry jam.\nIncludes 7 measured ingredients and step-by-step instructions.",
@@ -24707,9 +24599,7 @@
       "Add chopped green onion to the cabbage, toss thoroughly with the kimchi paste, and ferment briefly before storing."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Vegetables",
-      "Side Dishes for Rice"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "양배추김치 김치 양배추요리 반찬"
   },
@@ -25284,7 +25174,7 @@
     "id": "lkHZJL4YN-Q",
     "title": "10-Minute Stir-Fried Kimchi & Sausages (Kimchi-bokkeum)",
     "shortTitle": "Sausage Kimchi Stir-Fry",
-    "category": "Kimchi & Pickles",
+    "category": "Stir-Fry",
     "youtubeId": "lkHZJL4YN-Q",
     "youtubeUrl": "https://www.youtube.com/watch?v=lkHZJL4YN-Q&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/lkHZJL4YN-Q.webp",
@@ -25336,7 +25226,6 @@
       "Toss in the green onion and toasted sesame seeds before serving."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Stir-Fry",
       "Side Dishes for Rice"
     ],
@@ -25704,7 +25593,7 @@
     "id": "kEu7YFfw4Mo",
     "title": "Extra-Crispy Rice Flour Kimchi Pancake (Kimchi-jeon)",
     "shortTitle": "Crispy Rice Kimchi Jeon",
-    "category": "Kimchi & Pickles",
+    "category": "Korean Pancakes",
     "youtubeId": "kEu7YFfw4Mo",
     "youtubeUrl": "https://www.youtube.com/watch?v=kEu7YFfw4Mo&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/kEu7YFfw4Mo.webp",
@@ -25756,8 +25645,7 @@
       "Heat generous cooking oil in a pan and pan-fry thin scoops of batter until deeply golden and crispy on both sides."
     ],
     "categories": [
-      "Korean Pancakes",
-      "Kimchi & Pickles"
+      "Korean Pancakes"
     ],
     "searchKeywordsKo": "바삭한 김치부침개 김치전 쌀가루김치전 부침개"
   },
@@ -26361,7 +26249,7 @@
     "id": "jUnc2EexRMc",
     "title": "Braised Aged Kimchi & Potatoes without Meat (Gamja Kimchi-jjim)",
     "shortTitle": "Potato Kimchi-jjim",
-    "category": "Kimchi & Pickles",
+    "category": "Braised",
     "youtubeId": "jUnc2EexRMc",
     "youtubeUrl": "https://www.youtube.com/watch?v=jUnc2EexRMc&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/jUnc2EexRMc.webp",
@@ -26421,7 +26309,6 @@
       "Cover and braise over medium-low heat until the potatoes are fork-tender and the kimchi melts in your mouth."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Braised",
       "Vegetables"
     ],
@@ -26754,7 +26641,6 @@
     ],
     "categories": [
       "Rice",
-      "Kimchi & Pickles",
       "Stir-Fry"
     ],
     "searchKeywordsKo": "김치볶음밥 총각무김치볶음밥 치즈김치볶음밥 볶음밥 밥도둑"
@@ -28458,7 +28344,6 @@
     ],
     "categories": [
       "Meat",
-      "Kimchi & Pickles",
       "Braised"
     ],
     "searchKeywordsKo": "묵은지삼겹살찜 삼겹살김치찜 삼겹살요리 묵은지요리"
@@ -29001,8 +28886,7 @@
     ],
     "categories": [
       "Rice",
-      "Soups & Stews",
-      "Kimchi & Pickles"
+      "Soups & Stews"
     ],
     "searchKeywordsKo": "김치찌개 오징어김치찌개 볶음김치 오징어찌개 밥도둑"
   },
@@ -29631,8 +29515,7 @@
       "Roll into neat mini gimbap rolls and serve."
     ],
     "categories": [
-      "Rice",
-      "Kimchi & Pickles"
+      "Rice"
     ],
     "searchKeywordsKo": "꼬마김밥 김밥밥양념 스팸김밥 김밥 김밥싸는법"
   },
@@ -30890,7 +30773,6 @@
     ],
     "categories": [
       "Rice",
-      "Kimchi & Pickles",
       "Stir-Fry"
     ],
     "searchKeywordsKo": "김치볶음밥 베이컨김치볶음밥 볶음밥 김치요리 밥도둑"
@@ -31001,7 +30883,6 @@
     ],
     "categories": [
       "Noodles",
-      "Kimchi & Pickles",
       "Salad & Cold"
     ],
     "searchKeywordsKo": "김치비빔국수 씻은김치비빔국수 비빔국수"
@@ -31170,7 +31051,7 @@
     "id": "4bkGsxEUtdY",
     "title": "Braised Aged Kimchi with Anchovies & Doenjang",
     "shortTitle": "Anchovy Braised Kimchi",
-    "category": "Kimchi & Pickles",
+    "category": "Braised",
     "youtubeId": "4bkGsxEUtdY",
     "youtubeUrl": "https://www.youtube.com/watch?v=4bkGsxEUtdY&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/4bkGsxEUtdY.webp",
@@ -31242,7 +31123,6 @@
       "Braise gently until tender and flavorful, finishing with green onion and toasted sesame seeds."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Braised",
       "Side Dishes for Rice"
     ],
@@ -32902,7 +32782,7 @@
     "id": "Lb4nRuyRnmY",
     "title": "Restaurant-Style Brothy Radish Cube Kimchi (Gungmul-kkakdugi)",
     "shortTitle": "Brothy Radish Kimchi",
-    "category": "Vegetables",
+    "category": "Kimchi & Pickles",
     "youtubeId": "Lb4nRuyRnmY",
     "youtubeUrl": "https://www.youtube.com/watch?v=Lb4nRuyRnmY&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/Lb4nRuyRnmY.webp",
@@ -32958,7 +32838,6 @@
       "Mix thoroughly, pack into an airtight container, and ferment at room temperature for 1-2 days before refrigerating."
     ],
     "categories": [
-      "Vegetables",
       "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "깍두기 국물깍두기 식당깍두기 무김치 김치"
@@ -33134,7 +33013,6 @@
     "categories": [
       "Tofu & Eggs",
       "Noodles",
-      "Kimchi & Pickles",
       "Soups & Stews"
     ],
     "searchKeywordsKo": "김치장칼국수 장칼국수 칼국수 김치요리 면요리"
@@ -33478,8 +33356,7 @@
     ],
     "categories": [
       "Tofu & Eggs",
-      "Soups & Stews",
-      "Kimchi & Pickles"
+      "Soups & Stews"
     ],
     "searchKeywordsKo": "김치찌개 쌈장김치찌개 사골김치찌개 김치요리"
   },
@@ -33752,7 +33629,7 @@
     "id": "KGaArEzMxI0",
     "title": "Stir-Fried Aged Kimchi & Fish Cakes (Mugeunji Eomuk-bokkeum)",
     "shortTitle": "Kimchi & Fish Cake Stir-Fry",
-    "category": "Kimchi & Pickles",
+    "category": "Stir-Fry",
     "youtubeId": "KGaArEzMxI0",
     "youtubeUrl": "https://www.youtube.com/watch?v=KGaArEzMxI0&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/KGaArEzMxI0.webp",
@@ -33804,7 +33681,6 @@
       "Toss in green onion and toasted sesame seeds before serving."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Stir-Fry",
       "Side Dishes for Rice"
     ],
@@ -33957,7 +33833,7 @@
     "id": "nZemiIYsRag",
     "title": "Squid & Sweet Corn Kimchi Pancake (Ojingeo Kimchi-jeon)",
     "shortTitle": "Squid Corn Kimchi Jeon",
-    "category": "Kimchi & Pickles",
+    "category": "Korean Pancakes",
     "youtubeId": "nZemiIYsRag",
     "youtubeUrl": "https://www.youtube.com/watch?v=nZemiIYsRag&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/nZemiIYsRag.webp",
@@ -34006,7 +33882,6 @@
     ],
     "categories": [
       "Korean Pancakes",
-      "Kimchi & Pickles",
       "Seafood & Fish"
     ],
     "searchKeywordsKo": "오징어김치전 옥수수김치전 김치부침개 김치전"
@@ -34765,7 +34640,7 @@
     "id": "LE6KeGxixV4",
     "title": "Refreshing Apple & Cabbage Fizz Pickles (Yangbaechu-sagwa-pickle)",
     "shortTitle": "Apple & Cabbage Pickles",
-    "category": "Vegetables",
+    "category": "Kimchi & Pickles",
     "youtubeId": "LE6KeGxixV4",
     "youtubeUrl": "https://www.youtube.com/watch?v=LE6KeGxixV4&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/LE6KeGxixV4.webp",
@@ -34801,9 +34676,7 @@
       "Chill in the refrigerator for several hours until crisp and lightly pickled."
     ],
     "categories": [
-      "Vegetables",
-      "Kimchi & Pickles",
-      "Salad & Cold"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "양배추피클 양배추사과피클 다이어트요리 양배추요리"
   },
@@ -34952,9 +34825,7 @@
       "Sprinkle with toasted sesame seeds and serve fresh."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Salad & Cold",
-      "Vegetables"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "알배추겉절이 겉절이 사과겉절이 추석음식"
   },
@@ -35124,7 +34995,6 @@
     ],
     "categories": [
       "Meat",
-      "Kimchi & Pickles",
       "Noodles",
       "Soups & Stews"
     ],
@@ -35574,8 +35444,7 @@
       "Roll tightly, brush lightly with sesame oil, and slice into bite-sized pieces."
     ],
     "categories": [
-      "Rice",
-      "Kimchi & Pickles"
+      "Rice"
     ],
     "searchKeywordsKo": "묵은지김밥 소세지김밥 김밥 묵은지요리 분식집"
   },
@@ -35979,7 +35848,6 @@
       "Cover and braise over medium-low heat until the kimchi and potatoes are melt-in-your-mouth tender, topping with chili peppers and green onion."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Braised",
       "Soups & Stews"
     ],
@@ -36054,8 +35922,7 @@
     ],
     "categories": [
       "Noodles",
-      "Soups & Stews",
-      "Kimchi & Pickles"
+      "Soups & Stews"
     ],
     "searchKeywordsKo": "김치수제비국수 김치수제비 만두피수제비 비오는날"
   },
@@ -36243,7 +36110,6 @@
     "categories": [
       "Tofu & Eggs",
       "Korean Pancakes",
-      "Kimchi & Pickles",
       "Seafood & Fish"
     ],
     "searchKeywordsKo": "반반부침개 김치전 부추전 부침개 비오는날음식"
@@ -36372,7 +36238,7 @@
     "id": "5ZvBqGLWcaY",
     "title": "Savory Soy-Pickled Onions & Green Chili Peppers (Yangpa Jangajji)",
     "shortTitle": "Soy-Pickled Onions",
-    "category": "Noodles",
+    "category": "Kimchi & Pickles",
     "youtubeId": "5ZvBqGLWcaY",
     "youtubeUrl": "https://www.youtube.com/watch?v=5ZvBqGLWcaY&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/5ZvBqGLWcaY.webp",
@@ -36416,9 +36282,7 @@
       "Refrigerate for 1 day before serving."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Vegetables",
-      "Side Dishes for Rice"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "양파장아찌 양파절임 밑반찬"
   },
@@ -36490,7 +36354,6 @@
       "Finish with sesame oil and toasted sesame seeds."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Seafood & Fish",
       "Stir-Fry"
     ],
@@ -36619,7 +36482,7 @@
     "id": "CuqC5aURbrc",
     "title": "Crispy Starch-Boosted Kimchi Pancake (Kimchi-jeon)",
     "shortTitle": "Crispy Starch Kimchi Jeon",
-    "category": "Kimchi & Pickles",
+    "category": "Korean Pancakes",
     "youtubeId": "CuqC5aURbrc",
     "youtubeUrl": "https://www.youtube.com/watch?v=CuqC5aURbrc&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/CuqC5aURbrc.webp",
@@ -36663,8 +36526,7 @@
       "Pan-fry in generous cooking oil over medium-high heat until crispy and golden on both sides."
     ],
     "categories": [
-      "Korean Pancakes",
-      "Kimchi & Pickles"
+      "Korean Pancakes"
     ],
     "searchKeywordsKo": "김치전 바삭한김치전 전분김치전 비오는날음식"
   },
@@ -37398,7 +37260,6 @@
     "categories": [
       "Meat",
       "Rice",
-      "Kimchi & Pickles",
       "Seafood & Fish"
     ],
     "searchKeywordsKo": "묵은지김밥 멸치김밥 김밥 묵은지멸치김밥"
@@ -38446,7 +38307,6 @@
     ],
     "categories": [
       "Rice",
-      "Kimchi & Pickles",
       "Stir-Fry"
     ],
     "searchKeywordsKo": "깍두기볶음밥 김치볶음밥 깍두기 스팸 볶음밥"
@@ -38702,7 +38562,6 @@
     ],
     "categories": [
       "Meat",
-      "Kimchi & Pickles",
       "Braised"
     ],
     "searchKeywordsKo": "김치찜 묵은지김치찜 돼지고기김치찜 묵은지요리"
@@ -39323,7 +39182,7 @@
     "id": "vwWC4MaXRc8",
     "title": "Spam & Aged Kimchi Fried Rice",
     "shortTitle": "Spam Kimchi Fried Rice",
-    "category": "Kimchi & Pickles",
+    "category": "Rice",
     "youtubeId": "vwWC4MaXRc8",
     "youtubeUrl": "https://www.youtube.com/watch?v=vwWC4MaXRc8&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/vwWC4MaXRc8.webp",
@@ -39372,7 +39231,6 @@
     ],
     "categories": [
       "Rice",
-      "Kimchi & Pickles",
       "Meat"
     ],
     "searchKeywordsKo": "스팸김치볶음밥 김치볶음밥 스팸볶음밥"
@@ -39492,7 +39350,6 @@
     ],
     "categories": [
       "Rice",
-      "Kimchi & Pickles",
       "Braised"
     ],
     "searchKeywordsKo": "신김치된장지짐 김치지짐 묵은지지짐 볶음김치 반찬 밥도둑"
@@ -40007,9 +39864,7 @@
       "Toss the salted cabbage, green onion, and carrot in the seasoning, finishing with toasted sesame seeds."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Salad & Cold",
-      "Vegetables"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "배추겉절이 겉절이 유자청겉절이 설음식"
   },
@@ -40259,7 +40114,7 @@
     "id": "66qV_DwA-5k",
     "title": "Braised Stir-Fried Aged Kimchi & Spam",
     "shortTitle": "Spam Stir-Fried Kimchi",
-    "category": "Kimchi & Pickles",
+    "category": "Stir-Fry",
     "youtubeId": "66qV_DwA-5k",
     "youtubeUrl": "https://www.youtube.com/watch?v=66qV_DwA-5k&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/66qV_DwA-5k.webp",
@@ -40331,7 +40186,6 @@
       "Turn off the heat and finish with sesame oil and toasted sesame seeds."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Stir-Fry",
       "Meat",
       "Side Dishes for Rice"
@@ -41209,8 +41063,7 @@
       "Slice into bite-sized pieces and serve."
     ],
     "categories": [
-      "Rice",
-      "Kimchi & Pickles"
+      "Rice"
     ],
     "searchKeywordsKo": "김치김밥 김밥 김치요리 볶음김치 김밥만들기"
   },
@@ -41573,8 +41426,7 @@
       "Season the cooled broth with anchovy fish sauce and sweetener, pack the cabbage and vegetables into a container, pour in the broth, and ferment."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Vegetables"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "백김치 물김치 배추절이기 김치"
   },
@@ -42288,7 +42140,7 @@
     "id": "ktc360ozEAo",
     "title": "Squid & Aged Kimchi Stir-Fry (Ojingeo Kimchi-bokkeum)",
     "shortTitle": "Squid Kimchi Stir-Fry",
-    "category": "Kimchi & Pickles",
+    "category": "Stir-Fry",
     "youtubeId": "ktc360ozEAo",
     "youtubeUrl": "https://www.youtube.com/watch?v=ktc360ozEAo&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/ktc360ozEAo.webp",
@@ -42360,7 +42212,6 @@
       "Finish with toasted sesame seeds and serve warm."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Stir-Fry",
       "Seafood & Fish"
     ],
@@ -42587,7 +42438,7 @@
     "id": "40-kmR6vlpw",
     "title": "Savory Soy-Pickled Roasted Seaweed (Gim-jangajji)",
     "shortTitle": "Soy-Pickled Seaweed",
-    "category": "Rice",
+    "category": "Kimchi & Pickles",
     "youtubeId": "40-kmR6vlpw",
     "youtubeUrl": "https://www.youtube.com/watch?v=40-kmR6vlpw&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/40-kmR6vlpw.webp",
@@ -42639,9 +42490,7 @@
       "Sprinkle with toasted sesame seeds and enjoy immediately or chilled."
     ],
     "categories": [
-      "Rice",
-      "Kimchi & Pickles",
-      "Side Dishes for Rice"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "김장아찌 김조림 김무침 장아찌 묵은김요리 밥도둑"
   },
@@ -42966,7 +42815,6 @@
       "Finish with chopped green onion and generous ground sesame seeds."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Seafood & Fish",
       "Stir-Fry"
     ],
@@ -44104,7 +43952,6 @@
     ],
     "categories": [
       "Tofu & Eggs",
-      "Kimchi & Pickles",
       "Side Dishes for Rice"
     ],
     "searchKeywordsKo": "묵은지계란말이 김치계란말이 계란말이 계란요리 반찬"
@@ -44492,7 +44339,6 @@
     ],
     "categories": [
       "Noodles",
-      "Kimchi & Pickles",
       "Salad & Cold"
     ],
     "searchKeywordsKo": "김치비빔국수 비빔국수 인생비빔국수"
@@ -44666,7 +44512,6 @@
     "categories": [
       "Meat",
       "Soups & Stews",
-      "Kimchi & Pickles",
       "Braised"
     ],
     "searchKeywordsKo": "묵은지닭볶음탕 닭볶음탕 닭도리탕 묵은지요리"
@@ -44741,7 +44586,7 @@
     "id": "23DsT-L4zbM",
     "title": "Refreshing Pickled Green Lettuce Water Kimchi (Sangchu Mul-kimchi)",
     "shortTitle": "Lettuce Water Kimchi",
-    "category": "Side Dishes for Rice",
+    "category": "Kimchi & Pickles",
     "youtubeId": "23DsT-L4zbM",
     "youtubeUrl": "https://www.youtube.com/watch?v=23DsT-L4zbM&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/23DsT-L4zbM.webp",
@@ -44817,9 +44662,7 @@
       "Combine the lettuce, cucumber, onion, and sliced Cheongyang chili peppers in a container, pour in the broth, and chill."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Vegetables",
-      "Salad & Cold"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "상추물김치 상추김치 물김치 여름김치"
   },
@@ -44881,7 +44724,7 @@
     "id": "38U034E7El8",
     "title": "Crispy Dried Shrimp Kimchi Pancake (Kimchi-jeon)",
     "shortTitle": "Dried Shrimp Kimchi Jeon",
-    "category": "Kimchi & Pickles",
+    "category": "Korean Pancakes",
     "youtubeId": "38U034E7El8",
     "youtubeUrl": "https://www.youtube.com/watch?v=38U034E7El8&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/38U034E7El8.webp",
@@ -44917,8 +44760,7 @@
       "Pan-fry in cooking oil until golden and crispy on both sides."
     ],
     "categories": [
-      "Korean Pancakes",
-      "Kimchi & Pickles"
+      "Korean Pancakes"
     ],
     "searchKeywordsKo": "김치전 건새우김치전 김치부침개 바삭한김치전"
   },
@@ -45351,7 +45193,6 @@
     "categories": [
       "Meat",
       "Tofu & Eggs",
-      "Kimchi & Pickles",
       "Braised"
     ],
     "searchKeywordsKo": "두부김치두루치기 두부두루치기 두부김치 두부요리"
@@ -45635,7 +45476,7 @@
     "id": "vYHKRo_opOA",
     "title": "Kalguksu-Shop Style Fresh Kimchi Salad (Geotjeori)",
     "shortTitle": "Kalguksu-Shop Geotjeori",
-    "category": "Noodles",
+    "category": "Kimchi & Pickles",
     "youtubeId": "vYHKRo_opOA",
     "youtubeUrl": "https://www.youtube.com/watch?v=vYHKRo_opOA&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/vYHKRo_opOA.webp",
@@ -45707,8 +45548,7 @@
       "Toss the cabbage and scallions with the paste and toasted sesame seeds."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Salad & Cold"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "칼국수집겉절이 겉절이 배추겉절이"
   },
@@ -45897,7 +45737,7 @@
     "id": "w0D2v3ptfbU",
     "title": "Diner-Style Spicy Radish Salad (Mu-saengchae)",
     "shortTitle": "Spicy Radish Salad",
-    "category": "Kimchi & Pickles",
+    "category": "Vegetables",
     "youtubeId": "w0D2v3ptfbU",
     "youtubeUrl": "https://www.youtube.com/watch?v=w0D2v3ptfbU&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/w0D2v3ptfbU.webp",
@@ -45961,7 +45801,6 @@
       "Finish with toasted sesame seeds and serve fresh."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Vegetables",
       "Side Dishes for Rice",
       "Salad & Cold"
@@ -46033,7 +45872,6 @@
     ],
     "categories": [
       "Rice",
-      "Kimchi & Pickles",
       "Braised"
     ],
     "searchKeywordsKo": "깻잎조림 깻잎장아찌 깻잎반찬 밥도둑 반찬"
@@ -46119,8 +45957,7 @@
     ],
     "categories": [
       "Rice",
-      "Tofu & Eggs",
-      "Kimchi & Pickles"
+      "Tofu & Eggs"
     ],
     "searchKeywordsKo": "김치김밥 김밥 김치요리 묵은지김밥 간단김밥"
   },
@@ -46341,8 +46178,7 @@
     ],
     "categories": [
       "Side Dishes for Rice",
-      "Stir-Fry",
-      "Kimchi & Pickles"
+      "Stir-Fry"
     ],
     "searchKeywordsKo": "어묵김치볶음 제육스타일어묵볶음 어묵볶음 밥도둑"
   },
@@ -46629,7 +46465,7 @@
     "id": "muZ6hUf5fPI",
     "title": "No-Boil Golden-Ratio Soy-Pickled Vegetables (Jangajji)",
     "shortTitle": "No-Boil Soy Pickles",
-    "category": "Noodles",
+    "category": "Kimchi & Pickles",
     "youtubeId": "muZ6hUf5fPI",
     "youtubeUrl": "https://www.youtube.com/watch?v=muZ6hUf5fPI&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/muZ6hUf5fPI.webp",
@@ -46685,8 +46521,7 @@
       "Refrigerate for 2-3 days before enjoying."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Vegetables"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "장아찌 양파장아찌 무장아찌 고추장아찌"
   },
@@ -46694,7 +46529,7 @@
     "id": "qakwXzw-mw0",
     "title": "Crispy Perilla Leaf & Dried Shrimp Pancakes (Kkaennip-jeon)",
     "shortTitle": "Perilla Leaf Jeon",
-    "category": "Kimchi & Pickles",
+    "category": "Korean Pancakes",
     "youtubeId": "qakwXzw-mw0",
     "youtubeUrl": "https://www.youtube.com/watch?v=qakwXzw-mw0&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/qakwXzw-mw0.webp",
@@ -46882,7 +46717,6 @@
     ],
     "categories": [
       "Meat",
-      "Kimchi & Pickles",
       "Vegetables",
       "Side Dishes for Rice"
     ],
@@ -47017,8 +46851,7 @@
     ],
     "categories": [
       "Rice",
-      "Tofu & Eggs",
-      "Kimchi & Pickles"
+      "Tofu & Eggs"
     ],
     "searchKeywordsKo": "김치볶음밥 분식집김치볶음밥 스팸김치볶음밥 볶음밥"
   },
@@ -47227,8 +47060,7 @@
     ],
     "categories": [
       "Tofu & Eggs",
-      "Soups & Stews",
-      "Kimchi & Pickles"
+      "Soups & Stews"
     ],
     "searchKeywordsKo": "청국장 청국장찌개 된장찌개 두부청국장 국물요리"
   },
@@ -47964,8 +47796,7 @@
     ],
     "categories": [
       "Meat",
-      "Stir-Fry",
-      "Kimchi & Pickles"
+      "Stir-Fry"
     ],
     "searchKeywordsKo": "돼지고기김치볶음 김치볶음 제육볶음 묵은지요리"
   },
@@ -48660,7 +48491,7 @@
     "id": "G3aFO4CHY24",
     "title": "Braised Aged Kimchi with Doenjang & Dried Shiitake (Mugeunji-jjim)",
     "shortTitle": "Doenjang Aged Kimchi",
-    "category": "Kimchi & Pickles",
+    "category": "Braised",
     "youtubeId": "G3aFO4CHY24",
     "youtubeUrl": "https://www.youtube.com/watch?v=G3aFO4CHY24&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/G3aFO4CHY24.webp",
@@ -48704,7 +48535,6 @@
       "Cover and braise over low-medium heat until the kimchi is tender and rich."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Braised",
       "Side Dishes for Rice"
     ],
@@ -48832,7 +48662,7 @@
     "id": "BrATCkUjNAA",
     "title": "Hearty Bean Sprout & Aged Kimchi Soup (Kongnamul Kimchi-guk)",
     "shortTitle": "Bean Sprout Kimchi Soup",
-    "category": "Kimchi & Pickles",
+    "category": "Soups & Stews",
     "youtubeId": "BrATCkUjNAA",
     "youtubeUrl": "https://www.youtube.com/watch?v=BrATCkUjNAA&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/BrATCkUjNAA.webp",
@@ -48888,8 +48718,7 @@
       "Top with chopped green onion and serve piping hot."
     ],
     "categories": [
-      "Soups & Stews",
-      "Kimchi & Pickles"
+      "Soups & Stews"
     ],
     "searchKeywordsKo": "콩나물김칫국 김칫국 국물요리 해장국"
   },
@@ -49435,8 +49264,7 @@
     ],
     "categories": [
       "Rice",
-      "Vegetables",
-      "Kimchi & Pickles"
+      "Vegetables"
     ],
     "searchKeywordsKo": "알배추찜 배추찜 알배추요리 배추 김치대신"
   },
@@ -49733,8 +49561,7 @@
       "Pack into a container and enjoy fresh or lightly fermented."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Vegetables"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "부추김치 5분부추김치 야쿠르트부추김치 부추무침"
   },
@@ -49976,7 +49803,6 @@
     "categories": [
       "Tofu & Eggs",
       "Soups & Stews",
-      "Kimchi & Pickles",
       "Meat"
     ],
     "searchKeywordsKo": "김치찌개 돼지고기김치찌개 사골김치찌개 찌개"
@@ -50860,8 +50686,7 @@
       "Refrigerate for 1-2 days before serving."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Vegetables"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "양파장아찌 사이다양파장아찌 장아찌 반찬"
   },
@@ -51208,7 +51033,6 @@
     ],
     "categories": [
       "Rice",
-      "Kimchi & Pickles",
       "Stir-Fry"
     ],
     "searchKeywordsKo": "스팸김치볶음 볶음김치 햄볶음 스팸 반찬 밥도둑"
@@ -51317,7 +51141,7 @@
     "id": "4fnc5jc8mOE",
     "title": "Crisp Cucumber & Napa Cabbage Water Kimchi (Oi-mulkimchi)",
     "shortTitle": "Cucumber Water Kimchi",
-    "category": "Vegetables",
+    "category": "Kimchi & Pickles",
     "youtubeId": "4fnc5jc8mOE",
     "youtubeUrl": "https://www.youtube.com/watch?v=4fnc5jc8mOE&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/4fnc5jc8mOE.webp",
@@ -51389,7 +51213,6 @@
       "Combine the cucumbers, cabbage, scallions, and red chilies in a container, pour in the seasoned broth, and ferment briefly before chilling."
     ],
     "categories": [
-      "Vegetables",
       "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "오이물김치 물김치 나박김치 오이요리 김치"
@@ -51556,7 +51379,7 @@
     "id": "vcC9sx6vLJg",
     "title": "Braised Aged Kimchi with Anchovies & Doenjang (Mugeunji-jjim)",
     "shortTitle": "Braised Aged Kimchi",
-    "category": "Kimchi & Pickles",
+    "category": "Braised",
     "youtubeId": "vcC9sx6vLJg",
     "youtubeUrl": "https://www.youtube.com/watch?v=vcC9sx6vLJg&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/vcC9sx6vLJg.webp",
@@ -51612,7 +51435,6 @@
       "Finish with Cheongyang chili peppers, green onion, and toasted sesame seeds."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Braised",
       "Side Dishes for Rice"
     ],
@@ -52424,8 +52246,7 @@
     ],
     "categories": [
       "Noodles",
-      "Soups & Stews",
-      "Kimchi & Pickles"
+      "Soups & Stews"
     ],
     "searchKeywordsKo": "김치수제비 수제비 장마철음식 국물요리"
   },
@@ -52936,7 +52757,7 @@
     "id": "xa01J0I4-oQ",
     "title": "Blanched Soy-Pickled Perilla Leaves (Kkaennip-jeorim)",
     "shortTitle": "Blanched Pickled Perilla",
-    "category": "Side Dishes for Rice",
+    "category": "Kimchi & Pickles",
     "youtubeId": "xa01J0I4-oQ",
     "youtubeUrl": "https://www.youtube.com/watch?v=xa01J0I4-oQ&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/xa01J0I4-oQ.webp",
@@ -53008,9 +52829,7 @@
       "Layer 2-3 blanched perilla leaves at a time in a container, spooning the marinade between layers, and chill."
     ],
     "categories": [
-      "Side Dishes for Rice",
-      "Kimchi & Pickles",
-      "Vegetables"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "깻잎절임 데친깻잎무침 깻잎김치 반찬 밥도둑"
   },
@@ -53749,8 +53568,7 @@
       "Toss the noodles with the soy sauce mixture, chopped kimchi, sesame oil, roasted seaweed flakes, and toasted sesame seeds."
     ],
     "categories": [
-      "Noodles",
-      "Kimchi & Pickles"
+      "Noodles"
     ],
     "searchKeywordsKo": "김국수 간장국수 김치국수 국수"
   },
@@ -53987,8 +53805,7 @@
       "Pack into a sterilized glass jar, top with a layer of sugar, and age before using as a sweet-spicy seasoning."
     ],
     "categories": [
-      "Sauces & Marinades",
-      "Kimchi & Pickles"
+      "Sauces & Marinades"
     ],
     "searchKeywordsKo": "고추청 청양고추청 만능양념 고추요리"
   },
@@ -54058,7 +53875,7 @@
     "id": "JQsAzzaS-bM",
     "title": "Canned Tuna Kimchi Pancake (Chamchi Kimchi-jeon)",
     "shortTitle": "Tuna Kimchi Pancake",
-    "category": "Kimchi & Pickles",
+    "category": "Korean Pancakes",
     "youtubeId": "JQsAzzaS-bM",
     "youtubeUrl": "https://www.youtube.com/watch?v=JQsAzzaS-bM&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/JQsAzzaS-bM.webp",
@@ -54107,7 +53924,6 @@
     ],
     "categories": [
       "Korean Pancakes",
-      "Kimchi & Pickles",
       "Seafood & Fish"
     ],
     "searchKeywordsKo": "참치김치전 김치부침개 김치전 참치캔요리"
@@ -54116,7 +53932,7 @@
     "id": "isVtFML3Fw4",
     "title": "5-Minute Microwave Steamed Baby Napa Cabbage (Albaechu-jjim)",
     "shortTitle": "Steamed Baby Cabbage",
-    "category": "Kimchi & Pickles",
+    "category": "Vegetables",
     "youtubeId": "isVtFML3Fw4",
     "youtubeUrl": "https://www.youtube.com/watch?v=isVtFML3Fw4&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/isVtFML3Fw4.webp",
@@ -54601,7 +54417,7 @@
     "id": "rx06MH4-QMc",
     "title": "Crispy Pan-Toasted Seasoned Perilla Leaves (Kkaennip Jaban)",
     "shortTitle": "Crispy Perilla Leaves",
-    "category": "Kimchi & Pickles",
+    "category": "Side Dishes for Rice",
     "youtubeId": "rx06MH4-QMc",
     "youtubeUrl": "https://www.youtube.com/watch?v=rx06MH4-QMc&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/rx06MH4-QMc.webp",
@@ -54731,7 +54547,6 @@
     ],
     "categories": [
       "Meat",
-      "Kimchi & Pickles",
       "Stir-Fry"
     ],
     "searchKeywordsKo": "묵은지삼겹살볶음 삼겹살김치볶음 제육볶음 묵은지요리"
@@ -54740,7 +54555,7 @@
     "id": "OtPJK9nrnMY",
     "title": "Spring Shepherd's Purse Soybean Paste Stew (Naengi Doenjang-jjigae)",
     "shortTitle": "Naengi Doenjang-jjigae",
-    "category": "Kimchi & Pickles",
+    "category": "Soups & Stews",
     "youtubeId": "OtPJK9nrnMY",
     "youtubeUrl": "https://www.youtube.com/watch?v=OtPJK9nrnMY&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/OtPJK9nrnMY.webp",
@@ -54813,7 +54628,7 @@
     "id": "o8bqVhbkg6M",
     "title": "Crunchy Spicy Seasoned Garlic Scapes (Maneuljjong-muchim)",
     "shortTitle": "Seasoned Garlic Scapes",
-    "category": "Kimchi & Pickles",
+    "category": "Vegetables",
     "youtubeId": "o8bqVhbkg6M",
     "youtubeUrl": "https://www.youtube.com/watch?v=o8bqVhbkg6M&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/o8bqVhbkg6M.webp",
@@ -54866,8 +54681,7 @@
     ],
     "categories": [
       "Vegetables",
-      "Side Dishes for Rice",
-      "Kimchi & Pickles"
+      "Side Dishes for Rice"
     ],
     "searchKeywordsKo": "마늘쫑무침 마늘종무침 반찬"
   },
@@ -55486,7 +55300,6 @@
     "categories": [
       "Meat",
       "Soups & Stews",
-      "Kimchi & Pickles",
       "Seafood & Fish"
     ],
     "searchKeywordsKo": "오징어김치찌개 김치찌개 오징어국 김치요리"
@@ -55605,7 +55418,6 @@
     ],
     "categories": [
       "Side Dishes for Rice",
-      "Kimchi & Pickles",
       "Seafood & Fish"
     ],
     "searchKeywordsKo": "무말랭이무침 진미채무침 무말랭이진미채 반찬"
@@ -56873,7 +56685,6 @@
     "categories": [
       "Vegetables",
       "Soups & Stews",
-      "Kimchi & Pickles",
       "Rice Cakes"
     ],
     "searchKeywordsKo": "김치콩나물국 콩나물김치국 김칫국 국밥 국물요리"
@@ -56926,9 +56737,7 @@
       "Finish with toasted sesame seeds and serve fresh."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Salad & Cold",
-      "Vegetables"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "봄동겉절이 봄동 겉절이 유자청겉절이 5분요리"
   },
@@ -56993,8 +56802,7 @@
     ],
     "categories": [
       "Rice",
-      "Seafood & Fish",
-      "Kimchi & Pickles"
+      "Seafood & Fish"
     ],
     "searchKeywordsKo": "묵은지참치김밥 참치김밥 묵은지김밥 김밥"
   },
@@ -57080,7 +56888,7 @@
     "id": "x8C6NWqHSpI",
     "title": "Winter Fish Cake & Aged Kimchi Stew (Eomuk Kimchi-jjigae)",
     "shortTitle": "Fish Cake Kimchi-jjigae",
-    "category": "Kimchi & Pickles",
+    "category": "Soups & Stews",
     "youtubeId": "x8C6NWqHSpI",
     "youtubeUrl": "https://www.youtube.com/watch?v=x8C6NWqHSpI&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/x8C6NWqHSpI.webp",
@@ -57144,8 +56952,7 @@
       "Add the fish cakes, Cheongyang chili pepper, red chili pepper, and green onion, simmering 5 more minutes before serving."
     ],
     "categories": [
-      "Soups & Stews",
-      "Kimchi & Pickles"
+      "Soups & Stews"
     ],
     "searchKeywordsKo": "어묵김치찌개 김치찌개 어묵요리 겨울찌개"
   },
@@ -57975,7 +57782,7 @@
     "id": "tzSJ4gS661Q",
     "title": "Crunchy Soy-Pickled Cabbage & Cucumber (Yangbaechu-jangajji)",
     "shortTitle": "Soy-Pickled Cabbage",
-    "category": "Vegetables",
+    "category": "Kimchi & Pickles",
     "youtubeId": "tzSJ4gS661Q",
     "youtubeUrl": "https://www.youtube.com/watch?v=tzSJ4gS661Q&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/tzSJ4gS661Q.webp",
@@ -58035,7 +57842,6 @@
       "Let cool completely, then refrigerate and enjoy after 1-2 days."
     ],
     "categories": [
-      "Vegetables",
       "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "양배추장아찌 양배추절임 장아찌 오이피클 양배추요리"
@@ -58044,7 +57850,7 @@
     "id": "hNX6kSrUMGM",
     "title": "Sweet Potato & Aged Kimchi Pancake (Goguma Kimchi-jeon)",
     "shortTitle": "Sweet Potato Kimchi Jeon",
-    "category": "Kimchi & Pickles",
+    "category": "Korean Pancakes",
     "youtubeId": "hNX6kSrUMGM",
     "youtubeUrl": "https://www.youtube.com/watch?v=hNX6kSrUMGM&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/hNX6kSrUMGM.webp",
@@ -58088,8 +57894,7 @@
       "Pan-fry in cooking oil over medium heat until golden and crispy on both sides."
     ],
     "categories": [
-      "Korean Pancakes",
-      "Kimchi & Pickles"
+      "Korean Pancakes"
     ],
     "searchKeywordsKo": "고구마김치전 김치부침개 김치전 비오는날부침개"
   },
@@ -58318,7 +58123,7 @@
     "id": "ajQatqzLYEQ",
     "title": "No-Boil Soy-Pickled Radish & Perilla Leaves (Mu-kkaennip-jangajji)",
     "shortTitle": "Pickled Radish & Perilla Leaves",
-    "category": "Vegetables",
+    "category": "Kimchi & Pickles",
     "youtubeId": "ajQatqzLYEQ",
     "youtubeUrl": "https://www.youtube.com/watch?v=ajQatqzLYEQ&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/ajQatqzLYEQ.webp",
@@ -58374,9 +58179,7 @@
       "Pour the pickling brine over top, press down lightly, and chill for 1 day before serving."
     ],
     "categories": [
-      "Vegetables",
-      "Kimchi & Pickles",
-      "Side Dishes for Rice"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "무장아찌 깻잎장아찌 무깻잎장아찌 장아찌 반찬"
   },
@@ -58529,7 +58332,7 @@
     "id": "zQ0E4iDCFuE",
     "title": "No-Brine Easy Scallion Kimchi (Jjokpa-kimchi)",
     "shortTitle": "Easy Scallion Kimchi",
-    "category": "Seafood & Fish",
+    "category": "Kimchi & Pickles",
     "youtubeId": "zQ0E4iDCFuE",
     "youtubeUrl": "https://www.youtube.com/watch?v=zQ0E4iDCFuE&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/zQ0E4iDCFuE.webp",
@@ -58585,8 +58388,7 @@
       "Coat the scallions evenly with the kimchi paste, starting from the white bulb ends, and tie into small bundles to ferment."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Vegetables"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "파김치 쪽파김치 쉬운파김치 김치담그기"
   },
@@ -58843,7 +58645,7 @@
     "id": "jSilhiBrryk",
     "title": "Seasoned Rinsed Aged Kimchi with Perilla Leaves (Mugeunji-muchim)",
     "shortTitle": "Seasoned Aged Kimchi",
-    "category": "Kimchi & Pickles",
+    "category": "Side Dishes for Rice",
     "youtubeId": "jSilhiBrryk",
     "youtubeUrl": "https://www.youtube.com/watch?v=jSilhiBrryk&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/jSilhiBrryk.webp",
@@ -58899,7 +58701,6 @@
       "Add the perilla leaves, chili peppers, green onion, sesame oil, and toasted sesame seeds, mixing well before serving."
     ],
     "categories": [
-      "Kimchi & Pickles",
       "Side Dishes for Rice",
       "Salad & Cold"
     ],
@@ -58974,7 +58775,7 @@
     "id": "SbohEa464s0",
     "title": "Corn-Syrup Cured Bossam Radish Kimchi (Bossam-mu-kimchi)",
     "shortTitle": "Bossam Radish Kimchi",
-    "category": "Vegetables",
+    "category": "Kimchi & Pickles",
     "youtubeId": "SbohEa464s0",
     "youtubeUrl": "https://www.youtube.com/watch?v=SbohEa464s0&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/SbohEa464s0.webp",
@@ -59046,9 +58847,7 @@
       "Toss the cured radish and scallions thoroughly in the seasoning paste and pack into a container."
     ],
     "categories": [
-      "Vegetables",
-      "Kimchi & Pickles",
-      "Side Dishes for Rice"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "보쌈무김치 무김치 무생채 무요리 김치"
   },
@@ -59212,7 +59011,6 @@
     "categories": [
       "Meat",
       "Soups & Stews",
-      "Kimchi & Pickles",
       "Tofu & Eggs"
     ],
     "searchKeywordsKo": "등갈비김치찌개 김치찌개 돼지등갈비김치찌개 국물요리"
@@ -59983,8 +59781,7 @@
       "Season the strained broth with plum extract, anchovy fish sauce, and fine sea salt, pour over the vegetables, and ferment until tangy."
     ],
     "categories": [
-      "Kimchi & Pickles",
-      "Vegetables"
+      "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "물김치 알배추물김치 나박김치 백김치 추석음식"
   },
@@ -60417,7 +60214,7 @@
     "id": "PEd4SIAQAOM",
     "title": "Dried Shrimp, Zucchini & Garlic Chive Pancake (Buchu Aehobak-jeon)",
     "shortTitle": "Zucchini & Chive Jeon",
-    "category": "Kimchi & Pickles",
+    "category": "Korean Pancakes",
     "youtubeId": "PEd4SIAQAOM",
     "youtubeUrl": "https://www.youtube.com/watch?v=PEd4SIAQAOM&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/PEd4SIAQAOM.webp",
@@ -60551,7 +60348,6 @@
     ],
     "categories": [
       "Rice",
-      "Kimchi & Pickles",
       "Stir-Fry"
     ],
     "searchKeywordsKo": "김치볶음 볶음김치 묵은지 반찬만들기 밥도둑"
@@ -61728,8 +61524,7 @@
       "Sprinkle some sesame seeds to finish."
     ],
     "categories": [
-      "Rice",
-      "Kimchi & Pickles"
+      "Rice"
     ],
     "searchKeywordsKo": "[ENG] '깍두기 볶음밥' 등심집에서 볶아주는 그 맛!"
   },
@@ -64331,8 +64126,7 @@
       "Roll tightly and slice into bite-sized pieces."
     ],
     "categories": [
-      "Rice",
-      "Kimchi & Pickles"
+      "Rice"
     ],
     "searchKeywordsKo": "청양고추김밥 땡초김밥 참치김밥 김밥"
   },
@@ -64951,7 +64745,6 @@
     "categories": [
       "Meat",
       "Soups & Stews",
-      "Kimchi & Pickles",
       "Seafood & Fish"
     ],
     "searchKeywordsKo": "멸치김치찌개 김치찌개 멸치육수김치찌개 국물요리"
@@ -65344,7 +65137,7 @@
     "id": "pSEuf2BNKfU",
     "title": "Easy Summer Cabbage & Cucumber Water Kimchi (Yangbaechu-mulkimchi)",
     "shortTitle": "Summer Cabbage Water Kimchi",
-    "category": "Vegetables",
+    "category": "Kimchi & Pickles",
     "youtubeId": "pSEuf2BNKfU",
     "youtubeUrl": "https://www.youtube.com/watch?v=pSEuf2BNKfU&list=PL-611RL1K_tiAKmnLpMavM24zskZQK2kV",
     "thumbnail": "/images/pSEuf2BNKfU.webp",
@@ -65396,7 +65189,6 @@
       "Let ferment briefly at room temperature, then chill before serving."
     ],
     "categories": [
-      "Vegetables",
       "Kimchi & Pickles"
     ],
     "searchKeywordsKo": "양배추물김치 물김치 여름김치 양배추요리"
@@ -66594,8 +66386,7 @@
     ],
     "categories": [
       "Meat",
-      "Stir-Fry",
-      "Kimchi & Pickles"
+      "Stir-Fry"
     ],
     "searchKeywordsKo": "김치제육볶음 제육볶음 돼지고기김치볶음 김치볶음"
   },
@@ -66936,7 +66727,6 @@
     ],
     "categories": [
       "Korean Pancakes",
-      "Kimchi & Pickles",
       "Seafood & Fish"
     ],
     "searchKeywordsKo": "김치전 오징어김치전 김치부침개"
@@ -67185,7 +66975,6 @@
     ],
     "categories": [
       "Soups & Stews",
-      "Kimchi & Pickles",
       "Side Dishes for Rice"
     ],
     "searchKeywordsKo": "어묵김치국 김치국 어묵국 국물요리"
@@ -67646,7 +67435,6 @@
     ],
     "categories": [
       "Noodles",
-      "Kimchi & Pickles",
       "Salad & Cold"
     ],
     "searchKeywordsKo": "김치비빔국수 비빔국수"

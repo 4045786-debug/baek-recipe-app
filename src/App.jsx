@@ -125,7 +125,7 @@ const SEARCH_SYNONYM_GROUPS = [
   ['fish cake', '어묵', '오뎅'],
   ['egg', 'eggs', 'gyeran', '달걀', '계란'],
   ['tofu', 'soft tofu', 'dubu', '두부', '순두부'],
-  ['kimchi', 'kkakdugi', '김치', '깍두기'],
+  ['kimchi', 'kkakdugi', 'geotjeori', 'mugeunji', 'dongchimi', 'seokbakji', '김치', '김칫', '깍두기', '겉절이', '묵은지', '동치미', '석박지'],
   ['potato', '감자'],
   ['sweet potato', '고구마'],
   ['radish', '무'],
@@ -329,6 +329,19 @@ function scoreRecipeSearch(recipe, rawQuery) {
     if (fuzzyMatchTerm(qNoSpace, catsText, catsNoSpace)) score = 35;
     else if (fuzzyMatchTerm(qNoSpace, ingText, ingNoSpace)) score = 25;
     else if (fuzzyMatchTerm(qNoSpace, bodyText, bodyNoSpace)) score = 15;
+  }
+
+  // 4. When searching for "김치" / "kimchi", rank pure kimchi varieties before dishes made with kimchi
+  if (score > 0 && (qNoSpace === '김치' || qNoSpace === 'kimchi')) {
+    const isKimchiTypeWord = /(kimchi|kkakdugi|geotjeori|dongchimi|seokbakji|김치|겉절이|깍두기|동치미|석박지|나박|파김치|백김치|물김치)/.test(
+      `${titleText} ${koText}`,
+    );
+    const isKimchiDish = /(stew|jjigae|soup|guk|fried rice|bokkeumbap|pancake|jeon|noodle|guksu|ramen|ramyeon|sujebi|kalguksu|gimbap|kimbap|dumpling|mandu|omelet|braised|jjim|stir-fry|bokkeum|duruchigi|bibimbap|salad|찌개|김칫국|김치국|탕|볶음밥|볶음|부침개|국수|라면|수제비|칼국수|김밥|만두|계란말이|김치찜|묵은지찜|조림|지짐|두루치기|비빔밥|무침)/.test(
+      `${titleText} ${koText}`,
+    );
+    if (isKimchiTypeWord && (catsText.includes('kimchi & pickles') || !isKimchiDish)) {
+      score += 500;
+    }
   }
 
   return score;
