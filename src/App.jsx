@@ -4,6 +4,7 @@ import {
   Check,
   Download,
   ExternalLink,
+  Film,
   Heart,
   Pencil,
   Plus,
@@ -21,6 +22,7 @@ import {
   getYoutubeThumb,
   getYoutubeUrl,
 } from './data/recipes';
+import AdminVideoStudio from './components/AdminVideoStudio';
 
 const STORAGE_SAVED_KEY = 'baek_recipe_saved_v1';
 const STORAGE_CHECKS_KEY = 'baek_recipe_checks_v1';
@@ -491,7 +493,7 @@ function LoadMoreButton({ shown, total, onLoadMore }) {
   );
 }
 
-function AdminBar({ adminMode, onToggle, editCount, onExport }) {
+function AdminBar({ adminMode, onToggle, editCount, onExport, onOpenVideoStudio }) {
   return (
     <div className="admin-bar">
       <label className="admin-toggle-label">
@@ -510,10 +512,16 @@ function AdminBar({ adminMode, onToggle, editCount, onExport }) {
       </label>
 
       {adminMode && (
-        <button type="button" className="export-json-btn" onClick={onExport}>
-          <Download size={13} />
-          Export JSON{editCount > 0 ? ` (${editCount})` : ''}
-        </button>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+          <button type="button" className="export-json-btn" onClick={onOpenVideoStudio}>
+            <Film size={13} />
+            AI Video Studio
+          </button>
+          <button type="button" className="export-json-btn" onClick={onExport}>
+            <Download size={13} />
+            Export JSON{editCount > 0 ? ` (${editCount})` : ''}
+          </button>
+        </div>
       )}
     </div>
   );
@@ -792,6 +800,45 @@ export default function App() {
 
   const [adminMode, setAdminMode] = useState(false);
   const [editingRecipe, setEditingRecipe] = useState(null);
+  const [videoStudioRecipeId, setVideoStudioRecipeId] = useState(null);
+  const [videoStudioOpen, setVideoStudioOpen] = useState(false);
+  const [videoRegistry, setVideoRegistry] = useState({});
+  const [hasVideoApiKey, setHasVideoApiKey] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    fetch('/api/videos/registry')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (active && data) {
+          setVideoRegistry(data.registry || {});
+          setHasVideoApiKey(Boolean(data.hasApiKey));
+        }
+      })
+      .catch(() => {
+        // Backend server optional when viewing static build
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const handleRegistryUpdate = (recipeId, entry) => {
+    setVideoRegistry((prev) => {
+      const next = { ...prev };
+      if (!entry) {
+        delete next[recipeId];
+      } else {
+        next[recipeId] = entry;
+      }
+      return next;
+    });
+  };
+
+  const openVideoStudio = (recipeId = null) => {
+    setVideoStudioRecipeId(recipeId);
+    setVideoStudioOpen(true);
+  };
 
   const [overrides, setOverrides] = useState(() => {
     try {
@@ -1024,6 +1071,7 @@ export default function App() {
             onToggle={() => setAdminMode((v) => !v)}
             editCount={editCount}
             onExport={handleExportJson}
+            onOpenVideoStudio={() => openVideoStudio(selectedRecipe.id)}
           />
           <main className="main-scroll">
             <div className="detail-hero">
@@ -1086,14 +1134,24 @@ export default function App() {
                   ))}
                 </div>
                 {adminMode && (
-                  <button
-                    type="button"
-                    className="edit-pill-btn"
-                    onClick={() => setEditingRecipe(selectedRecipe)}
-                  >
-                    <Pencil size={12} />
-                    Edit
-                  </button>
+                  <div style={{ display: 'flex', gap: 6 }}>
+                    <button
+                      type="button"
+                      className="edit-pill-btn"
+                      onClick={() => openVideoStudio(selectedRecipe.id)}
+                    >
+                      <Film size={12} />
+                      AI Video
+                    </button>
+                    <button
+                      type="button"
+                      className="edit-pill-btn"
+                      onClick={() => setEditingRecipe(selectedRecipe)}
+                    >
+                      <Pencil size={12} />
+                      Edit
+                    </button>
+                  </div>
                 )}
               </div>
 
@@ -1147,6 +1205,22 @@ export default function App() {
                   </div>
                 ))}
 
+                {videoRegistry[selectedRecipe.id]?.status === 'registered' &&
+                  videoRegistry[selectedRecipe.id]?.videoUrl && (
+                    <div className="ai-video-card">
+                      <div className="ai-video-card-head">
+                        <Film size={15} color="#ef4452" />
+                        <span>AI Cooking Video (English Subtitles)</span>
+                      </div>
+                      <video
+                        src={videoRegistry[selectedRecipe.id].videoUrl}
+                        controls
+                        playsInline
+                        className="ai-video-player"
+                      />
+                    </div>
+                  )}
+
                 <a
                   href={getYoutubeUrl(selectedRecipe)}
                   target="_blank"
@@ -1177,6 +1251,16 @@ export default function App() {
               onSave={handleSaveRecipeEdit}
             />
           )}
+          {videoStudioOpen && (
+            <AdminVideoStudio
+              recipes={recipes}
+              initialRecipeId={videoStudioRecipeId}
+              registry={videoRegistry}
+              hasApiKey={hasVideoApiKey}
+              onRegistryUpdate={handleRegistryUpdate}
+              onClose={() => setVideoStudioOpen(false)}
+            />
+          )}
         </div>
       </div>
     );
@@ -1198,6 +1282,7 @@ export default function App() {
             onToggle={() => setAdminMode((v) => !v)}
             editCount={editCount}
             onExport={handleExportJson}
+            onOpenVideoStudio={() => openVideoStudio(null)}
           />
           <header className="sub-header">
             <button
@@ -1265,6 +1350,7 @@ export default function App() {
           onToggle={() => setAdminMode((v) => !v)}
           editCount={editCount}
           onExport={handleExportJson}
+          onOpenVideoStudio={() => openVideoStudio(null)}
         />
         <main className={`main-scroll ${activeTab === 'home' ? 'has-bottom-nav' : ''}`}>
           {activeTab === 'home' && (
@@ -1668,6 +1754,16 @@ export default function App() {
             recipe={editingRecipe}
             onClose={() => setEditingRecipe(null)}
             onSave={handleSaveRecipeEdit}
+          />
+        )}
+        {videoStudioOpen && (
+          <AdminVideoStudio
+            recipes={recipes}
+            initialRecipeId={videoStudioRecipeId}
+            registry={videoRegistry}
+            hasApiKey={hasVideoApiKey}
+            onRegistryUpdate={handleRegistryUpdate}
+            onClose={() => setVideoStudioOpen(false)}
           />
         )}
       </div>

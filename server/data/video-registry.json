@@ -1,0 +1,119 @@
+{
+  "eIo2BaE6LxI": {
+    "recipeId": "eIo2BaE6LxI",
+    "recipeTitle": "Non-Clumping Kimchi Fried Rice (Kimchi Bokkeumbap)",
+    "status": "registered",
+    "plan": {
+      "recipeId": "eIo2BaE6LxI",
+      "recipeTitle": "Non-Clumping Kimchi Fried Rice (Kimchi Bokkeumbap)",
+      "thumbnail": "/images/thumbnails/eIo2BaE6LxI.webp",
+      "youtubeUrl": "https://www.youtube.com/watch?v=eIo2BaE6LxI",
+      "ingredientsSummary": "Kimchi (1 cup (160g)), Sausages (2 pcs (65g)), Green onion (1/2 cup (40g)), Cooking oil (3 tbsp (20g)), Dark soy sauce (1/2 tbsp (5g)), Fine red pepper powder (1/3 tbsp (3g)), Sugar (1/3 tbsp (3g))",
+      "continuityBible": "Dish: Non-Clumping Kimchi Fried Rice (Kimchi Bokkeumbap) featuring Kimchi (1 cup (160g)), Sausages (2 pcs (65g)), Green onion (1/2 cup (40g)), Cooking oil (3 tbsp (20g)), Dark soy sauce (1/2 tbsp (5g)), Fine red pepper powder (1/3 tbsp (3g)), Sugar (1/3 tbsp (3g)). Chef: Korean home chef in a crisp charcoal-gray linen apron over a clean white cotton crew-neck tee (hands and forearms in frame, no face). Kitchen: Warm modern Korean kitchen with light oak countertop, matte black induction stove, stainless steel prep bowls, warm side lighting from the left, shallow depth of field, 9:16 vertical. Reference thumbnail: /images/thumbnails/eIo2BaE6LxI.webp.",
+      "segmentPlan": {
+        "modelId": "google-flow-veo31",
+        "modelLabel": "Google Flow / Veo 3.1",
+        "aspectRatio": "9:16",
+        "targetSeconds": 24,
+        "actualSeconds": 24,
+        "difference": 0,
+        "clipCount": 3,
+        "estimatedCostUsd": 8.4,
+        "clips": [
+          {
+            "clip": 1,
+            "seconds": 8,
+            "start": 0,
+            "end": 8
+          },
+          {
+            "clip": 2,
+            "seconds": 8,
+            "start": 8,
+            "end": 16
+          },
+          {
+            "clip": 3,
+            "seconds": 8,
+            "start": 16,
+            "end": 24
+          }
+        ]
+      },
+      "scenes": [
+        {
+          "sceneIndex": 1,
+          "clip": 1,
+          "seconds": 8,
+          "start": 0,
+          "end": 8,
+          "camera": "Overhead static close-up",
+          "visualAction": "Halve the green onion lengthwise and slice thinly; thinly slice the sausages. Finely chop the kimchi using kitchen scissors. Heat cooking oil in a pan and stir-fry the green onion and sausages until golden brown.",
+          "subtitleText": "Halve the green onion lengthwise and slice thinly; thinly slice the sausages. Fin...",
+          "handoffFrame": "Clean mid-cook transition frame on the induction stove / prep counter ready for Scene 2.",
+          "firstFrameHint": "Fresh prep counter with measured ingredients",
+          "lastFrameHint": "Handoff frame for Scene 2",
+          "flowPrompt": "Continuity: Dish: Non-Clumping Kimchi Fried Rice (Kimchi Bokkeumbap) featuring Kimchi (1 cup (160g)), Sausages (2 pcs (65g)), Green onion (1/2 cup (40g)), Cooking oil (3 tbsp (20g)), Dark soy sauce (1/2 tbsp (5g)), Fine red pepper powder (1/3 tbsp (3g)), Sugar (1/3 tbsp (3g)). Chef: Korean home chef in a crisp charcoal-gray linen apron over a clean white cotton crew-neck tee (hands and forearms in frame, no face). Kitchen: Warm modern Korean kitchen with light oak countertop, matte black induction stove, stainless steel prep bowls, warm side lighting from the left, shallow depth of field, 9:16 vertical. Reference thumbnail: /images/thumbnails/eIo2BaE6LxI.webp.\n\nOverhead static close-up for 8 seconds (9:16): Halve the green onion lengthwise and slice thinly; thinly slice the sausages. Finely chop the kimchi using kitchen scissors. Heat cooking oil in a pan and stir-fry the green onion and sausages until golden brown.\nThe clip ends on: Clean mid-cook transition frame on the induction stove / prep counter ready for Scene 2.\nAudio: Crisp natural cooking sounds (knife on wooden board, oil sizzle, pan stir, faint kitchen ambience). No background music, no spoken dialogue.\nAvoid: faces, readable text or watermarks, extra hands, morphing utensils, dish or plate changing color between cuts.",
+          "apiPayload": {
+            "model": "veo-3.1-generate-preview",
+            "prompt": "Continuity: Dish: Non-Clumping Kimchi Fried Rice (Kimchi Bokkeumbap) featuring Kimchi (1 cup (160g)), Sausages (2 pcs (65g)), Green onion (1/2 cup (40g)), Cooking oil (3 tbsp (20g)), Dark soy sauce (1/2 tbsp (5g)), Fine red pepper powder (1/3 tbsp (3g)), Sugar (1/3 tbsp (3g)). Chef: Korean home chef in a crisp charcoal-gray linen apron over a clean white cotton crew-neck tee (hands and forearms in frame, no face). Kitchen: Warm modern Korean kitchen with light oak countertop, matte black induction stove, stainless steel prep bowls, warm side lighting from the left, shallow depth of field, 9:16 vertical. Reference thumbnail: /images/thumbnails/eIo2BaE6LxI.webp.\n\nOverhead static close-up for 8 seconds (9:16): Halve the green onion lengthwise and slice thinly; thinly slice the sausages. Finely chop the kimchi using kitchen scissors. Heat cooking oil in a pan and stir-fry the green onion and sausages until golden brown.\nThe clip ends on: Clean mid-cook transition frame on the induction stove / prep counter ready for Scene 2.\nAudio: Crisp natural cooking sounds (knife on wooden board, oil sizzle, pan stir, faint kitchen ambience). No background music, no spoken dialogue.\nAvoid: faces, readable text or watermarks, extra hands, morphing utensils, dish or plate changing color between cuts.",
+            "durationSeconds": 8,
+            "aspectRatio": "9:16",
+            "referenceImage": "/images/thumbnails/eIo2BaE6LxI.webp"
+          }
+        },
+        {
+          "sceneIndex": 2,
+          "clip": 2,
+          "seconds": 8,
+          "start": 8,
+          "end": 16,
+          "camera": "45-degree slow push-in",
+          "visualAction": "Once the sausages are browned, add the sugar and stir-fry until slightly caramelized. When the caramelized aroma rises, add the soy sauce and stir-fry. Once moisture evaporates, add the kimchi and stir-fry over low heat (add a splash of water if seasonings clump).",
+          "subtitleText": "Once the sausages are browned, add the sugar and stir-fry until slightly carameli...",
+          "handoffFrame": "Clean mid-cook transition frame on the induction stove / prep counter ready for Scene 3.",
+          "firstFrameHint": "Last frame of Scene 1",
+          "lastFrameHint": "Handoff frame for Scene 3",
+          "flowPrompt": "Continuity: Dish: Non-Clumping Kimchi Fried Rice (Kimchi Bokkeumbap) featuring Kimchi (1 cup (160g)), Sausages (2 pcs (65g)), Green onion (1/2 cup (40g)), Cooking oil (3 tbsp (20g)), Dark soy sauce (1/2 tbsp (5g)), Fine red pepper powder (1/3 tbsp (3g)), Sugar (1/3 tbsp (3g)). Chef: Korean home chef in a crisp charcoal-gray linen apron over a clean white cotton crew-neck tee (hands and forearms in frame, no face). Kitchen: Warm modern Korean kitchen with light oak countertop, matte black induction stove, stainless steel prep bowls, warm side lighting from the left, shallow depth of field, 9:16 vertical. Reference thumbnail: /images/thumbnails/eIo2BaE6LxI.webp.\n\n45-degree slow push-in for 8 seconds (9:16): Once the sausages are browned, add the sugar and stir-fry until slightly caramelized. When the caramelized aroma rises, add the soy sauce and stir-fry. Once moisture evaporates, add the kimchi and stir-fry over low heat (add a splash of water if seasonings clump).\nThe clip ends on: Clean mid-cook transition frame on the induction stove / prep counter ready for Scene 3.\nAudio: Crisp natural cooking sounds (knife on wooden board, oil sizzle, pan stir, faint kitchen ambience). No background music, no spoken dialogue.\nAvoid: faces, readable text or watermarks, extra hands, morphing utensils, dish or plate changing color between cuts.",
+          "apiPayload": {
+            "model": "veo-3.1-generate-preview",
+            "prompt": "Continuity: Dish: Non-Clumping Kimchi Fried Rice (Kimchi Bokkeumbap) featuring Kimchi (1 cup (160g)), Sausages (2 pcs (65g)), Green onion (1/2 cup (40g)), Cooking oil (3 tbsp (20g)), Dark soy sauce (1/2 tbsp (5g)), Fine red pepper powder (1/3 tbsp (3g)), Sugar (1/3 tbsp (3g)). Chef: Korean home chef in a crisp charcoal-gray linen apron over a clean white cotton crew-neck tee (hands and forearms in frame, no face). Kitchen: Warm modern Korean kitchen with light oak countertop, matte black induction stove, stainless steel prep bowls, warm side lighting from the left, shallow depth of field, 9:16 vertical. Reference thumbnail: /images/thumbnails/eIo2BaE6LxI.webp.\n\n45-degree slow push-in for 8 seconds (9:16): Once the sausages are browned, add the sugar and stir-fry until slightly caramelized. When the caramelized aroma rises, add the soy sauce and stir-fry. Once moisture evaporates, add the kimchi and stir-fry over low heat (add a splash of water if seasonings clump).\nThe clip ends on: Clean mid-cook transition frame on the induction stove / prep counter ready for Scene 3.\nAudio: Crisp natural cooking sounds (knife on wooden board, oil sizzle, pan stir, faint kitchen ambience). No background music, no spoken dialogue.\nAvoid: faces, readable text or watermarks, extra hands, morphing utensils, dish or plate changing color between cuts.",
+            "durationSeconds": 8,
+            "aspectRatio": "9:16",
+            "referenceImage": "/images/thumbnails/eIo2BaE6LxI.webp"
+          }
+        },
+        {
+          "sceneIndex": 3,
+          "clip": 3,
+          "seconds": 8,
+          "start": 16,
+          "end": 24,
+          "camera": "Overhead hero hold with subtle push-in",
+          "visualAction": "Final plating of Kimchi Fried Rice: When the seasonings are evenly mixed, add the cooked rice and gently break up the grains with a ladle. Once the rice is completely separated, turn up the heat and stir-fry well. In a separate pan with a little oil, cook a sunny-side-up fried egg. Plate the kimchi fried rice, top with the fried egg, and garnish with ground sesame seeds and seaweed flakes. Landing cleanly on the finished hero dish matching the reference thumbnail.",
+          "subtitleText": "When the seasonings are evenly mixed, add the cooked rice and gently break up the...",
+          "handoffFrame": "Hero shot of finished Kimchi Fried Rice in a clean ceramic dish on the light oak counter, matching the reference thumbnail exactly.",
+          "firstFrameHint": "Last frame of Scene 2",
+          "lastFrameHint": "Reference thumbnail (/images/thumbnails/eIo2BaE6LxI.webp)",
+          "flowPrompt": "Continuity: Dish: Non-Clumping Kimchi Fried Rice (Kimchi Bokkeumbap) featuring Kimchi (1 cup (160g)), Sausages (2 pcs (65g)), Green onion (1/2 cup (40g)), Cooking oil (3 tbsp (20g)), Dark soy sauce (1/2 tbsp (5g)), Fine red pepper powder (1/3 tbsp (3g)), Sugar (1/3 tbsp (3g)). Chef: Korean home chef in a crisp charcoal-gray linen apron over a clean white cotton crew-neck tee (hands and forearms in frame, no face). Kitchen: Warm modern Korean kitchen with light oak countertop, matte black induction stove, stainless steel prep bowls, warm side lighting from the left, shallow depth of field, 9:16 vertical. Reference thumbnail: /images/thumbnails/eIo2BaE6LxI.webp.\n\nOverhead hero hold with subtle push-in for 8 seconds (9:16): Final plating of Kimchi Fried Rice: When the seasonings are evenly mixed, add the cooked rice and gently break up the grains with a ladle. Once the rice is completely separated, turn up the heat and stir-fry well. In a separate pan with a little oil, cook a sunny-side-up fried egg. Plate the kimchi fried rice, top with the fried egg, and garnish with ground sesame seeds and seaweed flakes. Landing cleanly on the finished hero dish matching the reference thumbnail.\nThe clip ends on: Hero shot of finished Kimchi Fried Rice in a clean ceramic dish on the light oak counter, matching the reference thumbnail exactly.\nAudio: Crisp natural cooking sounds (knife on wooden board, oil sizzle, pan stir, faint kitchen ambience). No background music, no spoken dialogue.\nAvoid: faces, readable text or watermarks, extra hands, morphing utensils, dish or plate changing color between cuts.",
+          "apiPayload": {
+            "model": "veo-3.1-generate-preview",
+            "prompt": "Continuity: Dish: Non-Clumping Kimchi Fried Rice (Kimchi Bokkeumbap) featuring Kimchi (1 cup (160g)), Sausages (2 pcs (65g)), Green onion (1/2 cup (40g)), Cooking oil (3 tbsp (20g)), Dark soy sauce (1/2 tbsp (5g)), Fine red pepper powder (1/3 tbsp (3g)), Sugar (1/3 tbsp (3g)). Chef: Korean home chef in a crisp charcoal-gray linen apron over a clean white cotton crew-neck tee (hands and forearms in frame, no face). Kitchen: Warm modern Korean kitchen with light oak countertop, matte black induction stove, stainless steel prep bowls, warm side lighting from the left, shallow depth of field, 9:16 vertical. Reference thumbnail: /images/thumbnails/eIo2BaE6LxI.webp.\n\nOverhead hero hold with subtle push-in for 8 seconds (9:16): Final plating of Kimchi Fried Rice: When the seasonings are evenly mixed, add the cooked rice and gently break up the grains with a ladle. Once the rice is completely separated, turn up the heat and stir-fry well. In a separate pan with a little oil, cook a sunny-side-up fried egg. Plate the kimchi fried rice, top with the fried egg, and garnish with ground sesame seeds and seaweed flakes. Landing cleanly on the finished hero dish matching the reference thumbnail.\nThe clip ends on: Hero shot of finished Kimchi Fried Rice in a clean ceramic dish on the light oak counter, matching the reference thumbnail exactly.\nAudio: Crisp natural cooking sounds (knife on wooden board, oil sizzle, pan stir, faint kitchen ambience). No background music, no spoken dialogue.\nAvoid: faces, readable text or watermarks, extra hands, morphing utensils, dish or plate changing color between cuts.",
+            "durationSeconds": 8,
+            "aspectRatio": "9:16",
+            "referenceImage": "/images/thumbnails/eIo2BaE6LxI.webp"
+          }
+        }
+      ],
+      "generatedAt": "2026-12-29T04:20:07.638Z"
+    },
+    "updatedAt": "2026-12-29T04:20:58.930Z",
+    "mode": "dummy",
+    "videoUrl": "/videos/eIo2BaE6LxI.mp4",
+    "srtUrl": "/api/videos/eIo2BaE6LxI/subtitles",
+    "sceneVariants": {
+      "2": 1
+    },
+    "registeredAt": "2026-12-29T04:20:58.929Z"
+  }
+}

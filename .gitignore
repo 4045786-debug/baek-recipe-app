@@ -6,4 +6,5 @@ __pycache__/
 .env
 cookies.txt
 src/data/*.backup.json
+server/workspace/
 
